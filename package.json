@@ -1,0 +1,12 @@
+{
+  "name": "indian-health-fitness-platform",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "echo 'Add eslint config per app'",
+    "test": "echo 'Add tests per app'"
+  }
+}

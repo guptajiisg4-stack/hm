@@ -1,0 +1,5402 @@
+[
+  {
+    "name": "Roti",
+    "category": "North Indian",
+    "calories": 120,
+    "protein": 3.2,
+    "carbs": 18,
+    "fats": 3.5,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Roti (ghar ka)",
+    "category": "North Indian",
+    "calories": 110,
+    "protein": 3.2,
+    "carbs": 18,
+    "fats": 3.0,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Roti (restaurant style)",
+    "category": "North Indian",
+    "calories": 142,
+    "protein": 3.2,
+    "carbs": 18,
+    "fats": 4.4,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Roti (low oil)",
+    "category": "North Indian",
+    "calories": 106,
+    "protein": 3.2,
+    "carbs": 18,
+    "fats": 2.4,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Roti (high protein)",
+    "category": "North Indian",
+    "calories": 127,
+    "protein": 4.3,
+    "carbs": 18,
+    "fats": 3.5,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Tandoori Roti",
+    "category": "North Indian",
+    "calories": 110,
+    "protein": 3.8,
+    "carbs": 20,
+    "fats": 1.2,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Tandoori Roti (ghar ka)",
+    "category": "North Indian",
+    "calories": 101,
+    "protein": 3.8,
+    "carbs": 20,
+    "fats": 1.0,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Tandoori Roti (restaurant style)",
+    "category": "North Indian",
+    "calories": 130,
+    "protein": 3.8,
+    "carbs": 20,
+    "fats": 1.5,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Tandoori Roti (low oil)",
+    "category": "North Indian",
+    "calories": 97,
+    "protein": 3.8,
+    "carbs": 20,
+    "fats": 0.8,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Tandoori Roti (high protein)",
+    "category": "North Indian",
+    "calories": 117,
+    "protein": 5.1,
+    "carbs": 20,
+    "fats": 1.2,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Naan",
+    "category": "North Indian",
+    "calories": 260,
+    "protein": 7,
+    "carbs": 40,
+    "fats": 8,
+    "portion": "1 naan"
+  },
+  {
+    "name": "Naan (ghar ka)",
+    "category": "North Indian",
+    "calories": 239,
+    "protein": 7,
+    "carbs": 40,
+    "fats": 6.8,
+    "portion": "1 naan"
+  },
+  {
+    "name": "Naan (restaurant style)",
+    "category": "North Indian",
+    "calories": 307,
+    "protein": 7,
+    "carbs": 40,
+    "fats": 10.0,
+    "portion": "1 naan"
+  },
+  {
+    "name": "Naan (low oil)",
+    "category": "North Indian",
+    "calories": 229,
+    "protein": 7,
+    "carbs": 40,
+    "fats": 5.6,
+    "portion": "1 naan"
+  },
+  {
+    "name": "Naan (high protein)",
+    "category": "North Indian",
+    "calories": 276,
+    "protein": 9.5,
+    "carbs": 40,
+    "fats": 8,
+    "portion": "1 naan"
+  },
+  {
+    "name": "Missi Roti",
+    "category": "North Indian",
+    "calories": 170,
+    "protein": 6,
+    "carbs": 25,
+    "fats": 5,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Missi Roti (ghar ka)",
+    "category": "North Indian",
+    "calories": 156,
+    "protein": 6,
+    "carbs": 25,
+    "fats": 4.2,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Missi Roti (restaurant style)",
+    "category": "North Indian",
+    "calories": 201,
+    "protein": 6,
+    "carbs": 25,
+    "fats": 6.2,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Missi Roti (low oil)",
+    "category": "North Indian",
+    "calories": 150,
+    "protein": 6,
+    "carbs": 25,
+    "fats": 3.5,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Missi Roti (high protein)",
+    "category": "North Indian",
+    "calories": 180,
+    "protein": 8.1,
+    "carbs": 25,
+    "fats": 5,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Dal Tadka",
+    "category": "North Indian",
+    "calories": 180,
+    "protein": 9,
+    "carbs": 22,
+    "fats": 6,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Dal Tadka (ghar ka)",
+    "category": "North Indian",
+    "calories": 166,
+    "protein": 9,
+    "carbs": 22,
+    "fats": 5.1,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Dal Tadka (restaurant style)",
+    "category": "North Indian",
+    "calories": 212,
+    "protein": 9,
+    "carbs": 22,
+    "fats": 7.5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Dal Tadka (low oil)",
+    "category": "North Indian",
+    "calories": 158,
+    "protein": 9,
+    "carbs": 22,
+    "fats": 4.2,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Dal Tadka (high protein)",
+    "category": "North Indian",
+    "calories": 191,
+    "protein": 12.2,
+    "carbs": 22,
+    "fats": 6,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Dal Makhani",
+    "category": "North Indian",
+    "calories": 240,
+    "protein": 11,
+    "carbs": 24,
+    "fats": 11,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Dal Makhani (ghar ka)",
+    "category": "North Indian",
+    "calories": 221,
+    "protein": 11,
+    "carbs": 24,
+    "fats": 9.3,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Dal Makhani (restaurant style)",
+    "category": "North Indian",
+    "calories": 283,
+    "protein": 11,
+    "carbs": 24,
+    "fats": 13.8,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Dal Makhani (low oil)",
+    "category": "North Indian",
+    "calories": 211,
+    "protein": 11,
+    "carbs": 24,
+    "fats": 7.7,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Dal Makhani (high protein)",
+    "category": "North Indian",
+    "calories": 254,
+    "protein": 14.9,
+    "carbs": 24,
+    "fats": 11,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Rajma",
+    "category": "North Indian",
+    "calories": 230,
+    "protein": 10,
+    "carbs": 30,
+    "fats": 7,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Rajma (ghar ka)",
+    "category": "North Indian",
+    "calories": 212,
+    "protein": 10,
+    "carbs": 30,
+    "fats": 6.0,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Rajma (restaurant style)",
+    "category": "North Indian",
+    "calories": 271,
+    "protein": 10,
+    "carbs": 30,
+    "fats": 8.8,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Rajma (low oil)",
+    "category": "North Indian",
+    "calories": 202,
+    "protein": 10,
+    "carbs": 30,
+    "fats": 4.9,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Rajma (high protein)",
+    "category": "North Indian",
+    "calories": 244,
+    "protein": 13.5,
+    "carbs": 30,
+    "fats": 7,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Chole",
+    "category": "North Indian",
+    "calories": 250,
+    "protein": 11,
+    "carbs": 32,
+    "fats": 8,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Chole (ghar ka)",
+    "category": "North Indian",
+    "calories": 230,
+    "protein": 11,
+    "carbs": 32,
+    "fats": 6.8,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Chole (restaurant style)",
+    "category": "North Indian",
+    "calories": 295,
+    "protein": 11,
+    "carbs": 32,
+    "fats": 10.0,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Chole (low oil)",
+    "category": "North Indian",
+    "calories": 220,
+    "protein": 11,
+    "carbs": 32,
+    "fats": 5.6,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Chole (high protein)",
+    "category": "North Indian",
+    "calories": 265,
+    "protein": 14.9,
+    "carbs": 32,
+    "fats": 8,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Kadhi Pakora",
+    "category": "North Indian",
+    "calories": 210,
+    "protein": 8,
+    "carbs": 18,
+    "fats": 10,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Kadhi Pakora (ghar ka)",
+    "category": "North Indian",
+    "calories": 193,
+    "protein": 8,
+    "carbs": 18,
+    "fats": 8.5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Kadhi Pakora (restaurant style)",
+    "category": "North Indian",
+    "calories": 248,
+    "protein": 8,
+    "carbs": 18,
+    "fats": 12.5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Kadhi Pakora (low oil)",
+    "category": "North Indian",
+    "calories": 185,
+    "protein": 8,
+    "carbs": 18,
+    "fats": 7.0,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Kadhi Pakora (high protein)",
+    "category": "North Indian",
+    "calories": 223,
+    "protein": 10.8,
+    "carbs": 18,
+    "fats": 10,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Palak Paneer",
+    "category": "North Indian",
+    "calories": 280,
+    "protein": 13,
+    "carbs": 12,
+    "fats": 20,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Palak Paneer (ghar ka)",
+    "category": "North Indian",
+    "calories": 258,
+    "protein": 13,
+    "carbs": 12,
+    "fats": 17.0,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Palak Paneer (restaurant style)",
+    "category": "North Indian",
+    "calories": 330,
+    "protein": 13,
+    "carbs": 12,
+    "fats": 25.0,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Palak Paneer (low oil)",
+    "category": "North Indian",
+    "calories": 246,
+    "protein": 13,
+    "carbs": 12,
+    "fats": 14.0,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Palak Paneer (high protein)",
+    "category": "North Indian",
+    "calories": 297,
+    "protein": 17.6,
+    "carbs": 12,
+    "fats": 20,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Paneer Butter Masala",
+    "category": "North Indian",
+    "calories": 340,
+    "protein": 12,
+    "carbs": 14,
+    "fats": 27,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Paneer Butter Masala (ghar ka)",
+    "category": "North Indian",
+    "calories": 313,
+    "protein": 12,
+    "carbs": 14,
+    "fats": 22.9,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Paneer Butter Masala (restaurant style)",
+    "category": "North Indian",
+    "calories": 401,
+    "protein": 12,
+    "carbs": 14,
+    "fats": 33.8,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Paneer Butter Masala (low oil)",
+    "category": "North Indian",
+    "calories": 299,
+    "protein": 12,
+    "carbs": 14,
+    "fats": 18.9,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Paneer Butter Masala (high protein)",
+    "category": "North Indian",
+    "calories": 360,
+    "protein": 16.2,
+    "carbs": 14,
+    "fats": 27,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Shahi Paneer",
+    "category": "North Indian",
+    "calories": 360,
+    "protein": 13,
+    "carbs": 16,
+    "fats": 28,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Shahi Paneer (ghar ka)",
+    "category": "North Indian",
+    "calories": 331,
+    "protein": 13,
+    "carbs": 16,
+    "fats": 23.8,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Shahi Paneer (restaurant style)",
+    "category": "North Indian",
+    "calories": 425,
+    "protein": 13,
+    "carbs": 16,
+    "fats": 35.0,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Shahi Paneer (low oil)",
+    "category": "North Indian",
+    "calories": 317,
+    "protein": 13,
+    "carbs": 16,
+    "fats": 19.6,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Shahi Paneer (high protein)",
+    "category": "North Indian",
+    "calories": 382,
+    "protein": 17.6,
+    "carbs": 16,
+    "fats": 28,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Aloo Gobi",
+    "category": "North Indian",
+    "calories": 190,
+    "protein": 5,
+    "carbs": 22,
+    "fats": 9,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Aloo Gobi (ghar ka)",
+    "category": "North Indian",
+    "calories": 175,
+    "protein": 5,
+    "carbs": 22,
+    "fats": 7.6,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Aloo Gobi (restaurant style)",
+    "category": "North Indian",
+    "calories": 224,
+    "protein": 5,
+    "carbs": 22,
+    "fats": 11.2,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Aloo Gobi (low oil)",
+    "category": "North Indian",
+    "calories": 167,
+    "protein": 5,
+    "carbs": 22,
+    "fats": 6.3,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Aloo Gobi (high protein)",
+    "category": "North Indian",
+    "calories": 201,
+    "protein": 6.8,
+    "carbs": 22,
+    "fats": 9,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Bhindi Masala",
+    "category": "North Indian",
+    "calories": 170,
+    "protein": 4,
+    "carbs": 15,
+    "fats": 10,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Bhindi Masala (ghar ka)",
+    "category": "North Indian",
+    "calories": 156,
+    "protein": 4,
+    "carbs": 15,
+    "fats": 8.5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Bhindi Masala (restaurant style)",
+    "category": "North Indian",
+    "calories": 201,
+    "protein": 4,
+    "carbs": 15,
+    "fats": 12.5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Bhindi Masala (low oil)",
+    "category": "North Indian",
+    "calories": 150,
+    "protein": 4,
+    "carbs": 15,
+    "fats": 7.0,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Bhindi Masala (high protein)",
+    "category": "North Indian",
+    "calories": 180,
+    "protein": 5.4,
+    "carbs": 15,
+    "fats": 10,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Baingan Bharta",
+    "category": "North Indian",
+    "calories": 160,
+    "protein": 4,
+    "carbs": 14,
+    "fats": 9,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Baingan Bharta (ghar ka)",
+    "category": "North Indian",
+    "calories": 147,
+    "protein": 4,
+    "carbs": 14,
+    "fats": 7.6,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Baingan Bharta (restaurant style)",
+    "category": "North Indian",
+    "calories": 189,
+    "protein": 4,
+    "carbs": 14,
+    "fats": 11.2,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Baingan Bharta (low oil)",
+    "category": "North Indian",
+    "calories": 141,
+    "protein": 4,
+    "carbs": 14,
+    "fats": 6.3,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Baingan Bharta (high protein)",
+    "category": "North Indian",
+    "calories": 170,
+    "protein": 5.4,
+    "carbs": 14,
+    "fats": 9,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Matar Paneer",
+    "category": "North Indian",
+    "calories": 310,
+    "protein": 14,
+    "carbs": 16,
+    "fats": 22,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Matar Paneer (ghar ka)",
+    "category": "North Indian",
+    "calories": 285,
+    "protein": 14,
+    "carbs": 16,
+    "fats": 18.7,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Matar Paneer (restaurant style)",
+    "category": "North Indian",
+    "calories": 366,
+    "protein": 14,
+    "carbs": 16,
+    "fats": 27.5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Matar Paneer (low oil)",
+    "category": "North Indian",
+    "calories": 273,
+    "protein": 14,
+    "carbs": 16,
+    "fats": 15.4,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Matar Paneer (high protein)",
+    "category": "North Indian",
+    "calories": 329,
+    "protein": 18.9,
+    "carbs": 16,
+    "fats": 22,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Jeera Aloo",
+    "category": "North Indian",
+    "calories": 210,
+    "protein": 4,
+    "carbs": 28,
+    "fats": 9,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Jeera Aloo (ghar ka)",
+    "category": "North Indian",
+    "calories": 193,
+    "protein": 4,
+    "carbs": 28,
+    "fats": 7.6,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Jeera Aloo (restaurant style)",
+    "category": "North Indian",
+    "calories": 248,
+    "protein": 4,
+    "carbs": 28,
+    "fats": 11.2,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Jeera Aloo (low oil)",
+    "category": "North Indian",
+    "calories": 185,
+    "protein": 4,
+    "carbs": 28,
+    "fats": 6.3,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Jeera Aloo (high protein)",
+    "category": "North Indian",
+    "calories": 223,
+    "protein": 5.4,
+    "carbs": 28,
+    "fats": 9,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Malai Kofta",
+    "category": "North Indian",
+    "calories": 370,
+    "protein": 10,
+    "carbs": 22,
+    "fats": 27,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Malai Kofta (ghar ka)",
+    "category": "North Indian",
+    "calories": 340,
+    "protein": 10,
+    "carbs": 22,
+    "fats": 22.9,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Malai Kofta (restaurant style)",
+    "category": "North Indian",
+    "calories": 437,
+    "protein": 10,
+    "carbs": 22,
+    "fats": 33.8,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Malai Kofta (low oil)",
+    "category": "North Indian",
+    "calories": 326,
+    "protein": 10,
+    "carbs": 22,
+    "fats": 18.9,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Malai Kofta (high protein)",
+    "category": "North Indian",
+    "calories": 392,
+    "protein": 13.5,
+    "carbs": 22,
+    "fats": 27,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Sarson Ka Saag",
+    "category": "North Indian",
+    "calories": 190,
+    "protein": 7,
+    "carbs": 14,
+    "fats": 11,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Sarson Ka Saag (ghar ka)",
+    "category": "North Indian",
+    "calories": 175,
+    "protein": 7,
+    "carbs": 14,
+    "fats": 9.3,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Sarson Ka Saag (restaurant style)",
+    "category": "North Indian",
+    "calories": 224,
+    "protein": 7,
+    "carbs": 14,
+    "fats": 13.8,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Sarson Ka Saag (low oil)",
+    "category": "North Indian",
+    "calories": 167,
+    "protein": 7,
+    "carbs": 14,
+    "fats": 7.7,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Sarson Ka Saag (high protein)",
+    "category": "North Indian",
+    "calories": 201,
+    "protein": 9.5,
+    "carbs": 14,
+    "fats": 11,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Makki Ki Roti",
+    "category": "North Indian",
+    "calories": 220,
+    "protein": 5,
+    "carbs": 33,
+    "fats": 7,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Makki Ki Roti (ghar ka)",
+    "category": "North Indian",
+    "calories": 202,
+    "protein": 5,
+    "carbs": 33,
+    "fats": 6.0,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Makki Ki Roti (restaurant style)",
+    "category": "North Indian",
+    "calories": 260,
+    "protein": 5,
+    "carbs": 33,
+    "fats": 8.8,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Makki Ki Roti (low oil)",
+    "category": "North Indian",
+    "calories": 194,
+    "protein": 5,
+    "carbs": 33,
+    "fats": 4.9,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Makki Ki Roti (high protein)",
+    "category": "North Indian",
+    "calories": 233,
+    "protein": 6.8,
+    "carbs": 33,
+    "fats": 7,
+    "portion": "1 roti"
+  },
+  {
+    "name": "Idli",
+    "category": "South Indian",
+    "calories": 58,
+    "protein": 2.1,
+    "carbs": 12,
+    "fats": 0.4,
+    "portion": "1 idli"
+  },
+  {
+    "name": "Idli (ghar ka)",
+    "category": "South Indian",
+    "calories": 53,
+    "protein": 2.1,
+    "carbs": 12,
+    "fats": 0.3,
+    "portion": "1 idli"
+  },
+  {
+    "name": "Idli (restaurant style)",
+    "category": "South Indian",
+    "calories": 68,
+    "protein": 2.1,
+    "carbs": 12,
+    "fats": 0.5,
+    "portion": "1 idli"
+  },
+  {
+    "name": "Idli (low oil)",
+    "category": "South Indian",
+    "calories": 51,
+    "protein": 2.1,
+    "carbs": 12,
+    "fats": 0.3,
+    "portion": "1 idli"
+  },
+  {
+    "name": "Idli (high protein)",
+    "category": "South Indian",
+    "calories": 61,
+    "protein": 2.8,
+    "carbs": 12,
+    "fats": 0.4,
+    "portion": "1 idli"
+  },
+  {
+    "name": "Dosa",
+    "category": "South Indian",
+    "calories": 168,
+    "protein": 4.2,
+    "carbs": 26,
+    "fats": 5,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Dosa (ghar ka)",
+    "category": "South Indian",
+    "calories": 155,
+    "protein": 4.2,
+    "carbs": 26,
+    "fats": 4.2,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Dosa (restaurant style)",
+    "category": "South Indian",
+    "calories": 198,
+    "protein": 4.2,
+    "carbs": 26,
+    "fats": 6.2,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Dosa (low oil)",
+    "category": "South Indian",
+    "calories": 148,
+    "protein": 4.2,
+    "carbs": 26,
+    "fats": 3.5,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Dosa (high protein)",
+    "category": "South Indian",
+    "calories": 178,
+    "protein": 5.7,
+    "carbs": 26,
+    "fats": 5,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Masala Dosa",
+    "category": "South Indian",
+    "calories": 320,
+    "protein": 7.5,
+    "carbs": 45,
+    "fats": 12,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Masala Dosa (ghar ka)",
+    "category": "South Indian",
+    "calories": 294,
+    "protein": 7.5,
+    "carbs": 45,
+    "fats": 10.2,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Masala Dosa (restaurant style)",
+    "category": "South Indian",
+    "calories": 378,
+    "protein": 7.5,
+    "carbs": 45,
+    "fats": 15.0,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Masala Dosa (low oil)",
+    "category": "South Indian",
+    "calories": 282,
+    "protein": 7.5,
+    "carbs": 45,
+    "fats": 8.4,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Masala Dosa (high protein)",
+    "category": "South Indian",
+    "calories": 339,
+    "protein": 10.1,
+    "carbs": 45,
+    "fats": 12,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Rava Dosa",
+    "category": "South Indian",
+    "calories": 250,
+    "protein": 5.5,
+    "carbs": 35,
+    "fats": 9,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Rava Dosa (ghar ka)",
+    "category": "South Indian",
+    "calories": 230,
+    "protein": 5.5,
+    "carbs": 35,
+    "fats": 7.6,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Rava Dosa (restaurant style)",
+    "category": "South Indian",
+    "calories": 295,
+    "protein": 5.5,
+    "carbs": 35,
+    "fats": 11.2,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Rava Dosa (low oil)",
+    "category": "South Indian",
+    "calories": 220,
+    "protein": 5.5,
+    "carbs": 35,
+    "fats": 6.3,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Rava Dosa (high protein)",
+    "category": "South Indian",
+    "calories": 265,
+    "protein": 7.4,
+    "carbs": 35,
+    "fats": 9,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Uttapam",
+    "category": "South Indian",
+    "calories": 220,
+    "protein": 6.5,
+    "carbs": 32,
+    "fats": 7,
+    "portion": "1 uttapam"
+  },
+  {
+    "name": "Uttapam (ghar ka)",
+    "category": "South Indian",
+    "calories": 202,
+    "protein": 6.5,
+    "carbs": 32,
+    "fats": 6.0,
+    "portion": "1 uttapam"
+  },
+  {
+    "name": "Uttapam (restaurant style)",
+    "category": "South Indian",
+    "calories": 260,
+    "protein": 6.5,
+    "carbs": 32,
+    "fats": 8.8,
+    "portion": "1 uttapam"
+  },
+  {
+    "name": "Uttapam (low oil)",
+    "category": "South Indian",
+    "calories": 194,
+    "protein": 6.5,
+    "carbs": 32,
+    "fats": 4.9,
+    "portion": "1 uttapam"
+  },
+  {
+    "name": "Uttapam (high protein)",
+    "category": "South Indian",
+    "calories": 233,
+    "protein": 8.8,
+    "carbs": 32,
+    "fats": 7,
+    "portion": "1 uttapam"
+  },
+  {
+    "name": "Pongal",
+    "category": "South Indian",
+    "calories": 290,
+    "protein": 8,
+    "carbs": 38,
+    "fats": 11,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Pongal (ghar ka)",
+    "category": "South Indian",
+    "calories": 267,
+    "protein": 8,
+    "carbs": 38,
+    "fats": 9.3,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Pongal (restaurant style)",
+    "category": "South Indian",
+    "calories": 342,
+    "protein": 8,
+    "carbs": 38,
+    "fats": 13.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Pongal (low oil)",
+    "category": "South Indian",
+    "calories": 255,
+    "protein": 8,
+    "carbs": 38,
+    "fats": 7.7,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Pongal (high protein)",
+    "category": "South Indian",
+    "calories": 307,
+    "protein": 10.8,
+    "carbs": 38,
+    "fats": 11,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Upma",
+    "category": "South Indian",
+    "calories": 230,
+    "protein": 6,
+    "carbs": 33,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Upma (ghar ka)",
+    "category": "South Indian",
+    "calories": 212,
+    "protein": 6,
+    "carbs": 33,
+    "fats": 6.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Upma (restaurant style)",
+    "category": "South Indian",
+    "calories": 271,
+    "protein": 6,
+    "carbs": 33,
+    "fats": 10.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Upma (low oil)",
+    "category": "South Indian",
+    "calories": 202,
+    "protein": 6,
+    "carbs": 33,
+    "fats": 5.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Upma (high protein)",
+    "category": "South Indian",
+    "calories": 244,
+    "protein": 8.1,
+    "carbs": 33,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Lemon Rice",
+    "category": "South Indian",
+    "calories": 260,
+    "protein": 5,
+    "carbs": 39,
+    "fats": 9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Lemon Rice (ghar ka)",
+    "category": "South Indian",
+    "calories": 239,
+    "protein": 5,
+    "carbs": 39,
+    "fats": 7.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Lemon Rice (restaurant style)",
+    "category": "South Indian",
+    "calories": 307,
+    "protein": 5,
+    "carbs": 39,
+    "fats": 11.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Lemon Rice (low oil)",
+    "category": "South Indian",
+    "calories": 229,
+    "protein": 5,
+    "carbs": 39,
+    "fats": 6.3,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Lemon Rice (high protein)",
+    "category": "South Indian",
+    "calories": 276,
+    "protein": 6.8,
+    "carbs": 39,
+    "fats": 9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Curd Rice",
+    "category": "South Indian",
+    "calories": 240,
+    "protein": 7,
+    "carbs": 34,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Curd Rice (ghar ka)",
+    "category": "South Indian",
+    "calories": 221,
+    "protein": 7,
+    "carbs": 34,
+    "fats": 6.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Curd Rice (restaurant style)",
+    "category": "South Indian",
+    "calories": 283,
+    "protein": 7,
+    "carbs": 34,
+    "fats": 10.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Curd Rice (low oil)",
+    "category": "South Indian",
+    "calories": 211,
+    "protein": 7,
+    "carbs": 34,
+    "fats": 5.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Curd Rice (high protein)",
+    "category": "South Indian",
+    "calories": 254,
+    "protein": 9.5,
+    "carbs": 34,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Sambar",
+    "category": "South Indian",
+    "calories": 140,
+    "protein": 6,
+    "carbs": 18,
+    "fats": 5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Sambar (ghar ka)",
+    "category": "South Indian",
+    "calories": 129,
+    "protein": 6,
+    "carbs": 18,
+    "fats": 4.2,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Sambar (restaurant style)",
+    "category": "South Indian",
+    "calories": 165,
+    "protein": 6,
+    "carbs": 18,
+    "fats": 6.2,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Sambar (low oil)",
+    "category": "South Indian",
+    "calories": 123,
+    "protein": 6,
+    "carbs": 18,
+    "fats": 3.5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Sambar (high protein)",
+    "category": "South Indian",
+    "calories": 148,
+    "protein": 8.1,
+    "carbs": 18,
+    "fats": 5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Rasam",
+    "category": "South Indian",
+    "calories": 70,
+    "protein": 2,
+    "carbs": 10,
+    "fats": 2,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Rasam (ghar ka)",
+    "category": "South Indian",
+    "calories": 64,
+    "protein": 2,
+    "carbs": 10,
+    "fats": 1.7,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Rasam (restaurant style)",
+    "category": "South Indian",
+    "calories": 83,
+    "protein": 2,
+    "carbs": 10,
+    "fats": 2.5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Rasam (low oil)",
+    "category": "South Indian",
+    "calories": 62,
+    "protein": 2,
+    "carbs": 10,
+    "fats": 1.4,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Rasam (high protein)",
+    "category": "South Indian",
+    "calories": 74,
+    "protein": 2.7,
+    "carbs": 10,
+    "fats": 2,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Avial",
+    "category": "South Indian",
+    "calories": 180,
+    "protein": 4.5,
+    "carbs": 16,
+    "fats": 10,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Avial (ghar ka)",
+    "category": "South Indian",
+    "calories": 166,
+    "protein": 4.5,
+    "carbs": 16,
+    "fats": 8.5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Avial (restaurant style)",
+    "category": "South Indian",
+    "calories": 212,
+    "protein": 4.5,
+    "carbs": 16,
+    "fats": 12.5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Avial (low oil)",
+    "category": "South Indian",
+    "calories": 158,
+    "protein": 4.5,
+    "carbs": 16,
+    "fats": 7.0,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Avial (high protein)",
+    "category": "South Indian",
+    "calories": 191,
+    "protein": 6.1,
+    "carbs": 16,
+    "fats": 10,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Poriyal",
+    "category": "South Indian",
+    "calories": 150,
+    "protein": 4,
+    "carbs": 14,
+    "fats": 8,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Poriyal (ghar ka)",
+    "category": "South Indian",
+    "calories": 138,
+    "protein": 4,
+    "carbs": 14,
+    "fats": 6.8,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Poriyal (restaurant style)",
+    "category": "South Indian",
+    "calories": 177,
+    "protein": 4,
+    "carbs": 14,
+    "fats": 10.0,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Poriyal (low oil)",
+    "category": "South Indian",
+    "calories": 132,
+    "protein": 4,
+    "carbs": 14,
+    "fats": 5.6,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Poriyal (high protein)",
+    "category": "South Indian",
+    "calories": 159,
+    "protein": 5.4,
+    "carbs": 14,
+    "fats": 8,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Medu Vada",
+    "category": "South Indian",
+    "calories": 150,
+    "protein": 3.5,
+    "carbs": 16,
+    "fats": 8,
+    "portion": "1 vada"
+  },
+  {
+    "name": "Medu Vada (ghar ka)",
+    "category": "South Indian",
+    "calories": 138,
+    "protein": 3.5,
+    "carbs": 16,
+    "fats": 6.8,
+    "portion": "1 vada"
+  },
+  {
+    "name": "Medu Vada (restaurant style)",
+    "category": "South Indian",
+    "calories": 177,
+    "protein": 3.5,
+    "carbs": 16,
+    "fats": 10.0,
+    "portion": "1 vada"
+  },
+  {
+    "name": "Medu Vada (low oil)",
+    "category": "South Indian",
+    "calories": 132,
+    "protein": 3.5,
+    "carbs": 16,
+    "fats": 5.6,
+    "portion": "1 vada"
+  },
+  {
+    "name": "Medu Vada (high protein)",
+    "category": "South Indian",
+    "calories": 159,
+    "protein": 4.7,
+    "carbs": 16,
+    "fats": 8,
+    "portion": "1 vada"
+  },
+  {
+    "name": "Appam",
+    "category": "South Indian",
+    "calories": 130,
+    "protein": 2.5,
+    "carbs": 24,
+    "fats": 2.5,
+    "portion": "1 appam"
+  },
+  {
+    "name": "Appam (ghar ka)",
+    "category": "South Indian",
+    "calories": 120,
+    "protein": 2.5,
+    "carbs": 24,
+    "fats": 2.1,
+    "portion": "1 appam"
+  },
+  {
+    "name": "Appam (restaurant style)",
+    "category": "South Indian",
+    "calories": 153,
+    "protein": 2.5,
+    "carbs": 24,
+    "fats": 3.1,
+    "portion": "1 appam"
+  },
+  {
+    "name": "Appam (low oil)",
+    "category": "South Indian",
+    "calories": 114,
+    "protein": 2.5,
+    "carbs": 24,
+    "fats": 1.8,
+    "portion": "1 appam"
+  },
+  {
+    "name": "Appam (high protein)",
+    "category": "South Indian",
+    "calories": 138,
+    "protein": 3.4,
+    "carbs": 24,
+    "fats": 2.5,
+    "portion": "1 appam"
+  },
+  {
+    "name": "Stew",
+    "category": "South Indian",
+    "calories": 170,
+    "protein": 4,
+    "carbs": 13,
+    "fats": 10,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Stew (ghar ka)",
+    "category": "South Indian",
+    "calories": 156,
+    "protein": 4,
+    "carbs": 13,
+    "fats": 8.5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Stew (restaurant style)",
+    "category": "South Indian",
+    "calories": 201,
+    "protein": 4,
+    "carbs": 13,
+    "fats": 12.5,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Stew (low oil)",
+    "category": "South Indian",
+    "calories": 150,
+    "protein": 4,
+    "carbs": 13,
+    "fats": 7.0,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Stew (high protein)",
+    "category": "South Indian",
+    "calories": 180,
+    "protein": 5.4,
+    "carbs": 13,
+    "fats": 10,
+    "portion": "1 katori"
+  },
+  {
+    "name": "Pesarattu",
+    "category": "South Indian",
+    "calories": 210,
+    "protein": 10,
+    "carbs": 28,
+    "fats": 6,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Pesarattu (ghar ka)",
+    "category": "South Indian",
+    "calories": 193,
+    "protein": 10,
+    "carbs": 28,
+    "fats": 5.1,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Pesarattu (restaurant style)",
+    "category": "South Indian",
+    "calories": 248,
+    "protein": 10,
+    "carbs": 28,
+    "fats": 7.5,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Pesarattu (low oil)",
+    "category": "South Indian",
+    "calories": 185,
+    "protein": 10,
+    "carbs": 28,
+    "fats": 4.2,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Pesarattu (high protein)",
+    "category": "South Indian",
+    "calories": 223,
+    "protein": 13.5,
+    "carbs": 28,
+    "fats": 6,
+    "portion": "1 dosa"
+  },
+  {
+    "name": "Adai",
+    "category": "South Indian",
+    "calories": 240,
+    "protein": 11,
+    "carbs": 30,
+    "fats": 8,
+    "portion": "1 adai"
+  },
+  {
+    "name": "Adai (ghar ka)",
+    "category": "South Indian",
+    "calories": 221,
+    "protein": 11,
+    "carbs": 30,
+    "fats": 6.8,
+    "portion": "1 adai"
+  },
+  {
+    "name": "Adai (restaurant style)",
+    "category": "South Indian",
+    "calories": 283,
+    "protein": 11,
+    "carbs": 30,
+    "fats": 10.0,
+    "portion": "1 adai"
+  },
+  {
+    "name": "Adai (low oil)",
+    "category": "South Indian",
+    "calories": 211,
+    "protein": 11,
+    "carbs": 30,
+    "fats": 5.6,
+    "portion": "1 adai"
+  },
+  {
+    "name": "Adai (high protein)",
+    "category": "South Indian",
+    "calories": 254,
+    "protein": 14.9,
+    "carbs": 30,
+    "fats": 8,
+    "portion": "1 adai"
+  },
+  {
+    "name": "Bisibelebath",
+    "category": "South Indian",
+    "calories": 320,
+    "protein": 10,
+    "carbs": 48,
+    "fats": 9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Bisibelebath (ghar ka)",
+    "category": "South Indian",
+    "calories": 294,
+    "protein": 10,
+    "carbs": 48,
+    "fats": 7.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Bisibelebath (restaurant style)",
+    "category": "South Indian",
+    "calories": 378,
+    "protein": 10,
+    "carbs": 48,
+    "fats": 11.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Bisibelebath (low oil)",
+    "category": "South Indian",
+    "calories": 282,
+    "protein": 10,
+    "carbs": 48,
+    "fats": 6.3,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Bisibelebath (high protein)",
+    "category": "South Indian",
+    "calories": 339,
+    "protein": 13.5,
+    "carbs": 48,
+    "fats": 9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Puliyodarai",
+    "category": "South Indian",
+    "calories": 300,
+    "protein": 6,
+    "carbs": 45,
+    "fats": 9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Puliyodarai (ghar ka)",
+    "category": "South Indian",
+    "calories": 276,
+    "protein": 6,
+    "carbs": 45,
+    "fats": 7.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Puliyodarai (restaurant style)",
+    "category": "South Indian",
+    "calories": 354,
+    "protein": 6,
+    "carbs": 45,
+    "fats": 11.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Puliyodarai (low oil)",
+    "category": "South Indian",
+    "calories": 264,
+    "protein": 6,
+    "carbs": 45,
+    "fats": 6.3,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Puliyodarai (high protein)",
+    "category": "South Indian",
+    "calories": 318,
+    "protein": 8.1,
+    "carbs": 45,
+    "fats": 9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Vada Pav",
+    "category": "Street Food",
+    "calories": 290,
+    "protein": 8,
+    "carbs": 34,
+    "fats": 13,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Vada Pav (ghar ka)",
+    "category": "Street Food",
+    "calories": 267,
+    "protein": 8,
+    "carbs": 34,
+    "fats": 11.0,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Vada Pav (restaurant style)",
+    "category": "Street Food",
+    "calories": 342,
+    "protein": 8,
+    "carbs": 34,
+    "fats": 16.2,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Vada Pav (low oil)",
+    "category": "Street Food",
+    "calories": 255,
+    "protein": 8,
+    "carbs": 34,
+    "fats": 9.1,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Vada Pav (high protein)",
+    "category": "Street Food",
+    "calories": 307,
+    "protein": 10.8,
+    "carbs": 34,
+    "fats": 13,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Pav Bhaji",
+    "category": "Street Food",
+    "calories": 420,
+    "protein": 11,
+    "carbs": 52,
+    "fats": 18,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Pav Bhaji (ghar ka)",
+    "category": "Street Food",
+    "calories": 386,
+    "protein": 11,
+    "carbs": 52,
+    "fats": 15.3,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Pav Bhaji (restaurant style)",
+    "category": "Street Food",
+    "calories": 496,
+    "protein": 11,
+    "carbs": 52,
+    "fats": 22.5,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Pav Bhaji (low oil)",
+    "category": "Street Food",
+    "calories": 370,
+    "protein": 11,
+    "carbs": 52,
+    "fats": 12.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Pav Bhaji (high protein)",
+    "category": "Street Food",
+    "calories": 445,
+    "protein": 14.9,
+    "carbs": 52,
+    "fats": 18,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Pani Puri",
+    "category": "Street Food",
+    "calories": 180,
+    "protein": 4,
+    "carbs": 30,
+    "fats": 4,
+    "portion": "6 puri"
+  },
+  {
+    "name": "Pani Puri (ghar ka)",
+    "category": "Street Food",
+    "calories": 166,
+    "protein": 4,
+    "carbs": 30,
+    "fats": 3.4,
+    "portion": "6 puri"
+  },
+  {
+    "name": "Pani Puri (restaurant style)",
+    "category": "Street Food",
+    "calories": 212,
+    "protein": 4,
+    "carbs": 30,
+    "fats": 5.0,
+    "portion": "6 puri"
+  },
+  {
+    "name": "Pani Puri (low oil)",
+    "category": "Street Food",
+    "calories": 158,
+    "protein": 4,
+    "carbs": 30,
+    "fats": 2.8,
+    "portion": "6 puri"
+  },
+  {
+    "name": "Pani Puri (high protein)",
+    "category": "Street Food",
+    "calories": 191,
+    "protein": 5.4,
+    "carbs": 30,
+    "fats": 4,
+    "portion": "6 puri"
+  },
+  {
+    "name": "Bhel Puri",
+    "category": "Street Food",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 34,
+    "fats": 7,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Bhel Puri (ghar ka)",
+    "category": "Street Food",
+    "calories": 202,
+    "protein": 6,
+    "carbs": 34,
+    "fats": 6.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Bhel Puri (restaurant style)",
+    "category": "Street Food",
+    "calories": 260,
+    "protein": 6,
+    "carbs": 34,
+    "fats": 8.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Bhel Puri (low oil)",
+    "category": "Street Food",
+    "calories": 194,
+    "protein": 6,
+    "carbs": 34,
+    "fats": 4.9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Bhel Puri (high protein)",
+    "category": "Street Food",
+    "calories": 233,
+    "protein": 8.1,
+    "carbs": 34,
+    "fats": 7,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Sev Puri",
+    "category": "Street Food",
+    "calories": 260,
+    "protein": 5,
+    "carbs": 30,
+    "fats": 11,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Sev Puri (ghar ka)",
+    "category": "Street Food",
+    "calories": 239,
+    "protein": 5,
+    "carbs": 30,
+    "fats": 9.3,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Sev Puri (restaurant style)",
+    "category": "Street Food",
+    "calories": 307,
+    "protein": 5,
+    "carbs": 30,
+    "fats": 13.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Sev Puri (low oil)",
+    "category": "Street Food",
+    "calories": 229,
+    "protein": 5,
+    "carbs": 30,
+    "fats": 7.7,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Sev Puri (high protein)",
+    "category": "Street Food",
+    "calories": 276,
+    "protein": 6.8,
+    "carbs": 30,
+    "fats": 11,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Dahi Puri",
+    "category": "Street Food",
+    "calories": 240,
+    "protein": 6,
+    "carbs": 28,
+    "fats": 10,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Dahi Puri (ghar ka)",
+    "category": "Street Food",
+    "calories": 221,
+    "protein": 6,
+    "carbs": 28,
+    "fats": 8.5,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Dahi Puri (restaurant style)",
+    "category": "Street Food",
+    "calories": 283,
+    "protein": 6,
+    "carbs": 28,
+    "fats": 12.5,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Dahi Puri (low oil)",
+    "category": "Street Food",
+    "calories": 211,
+    "protein": 6,
+    "carbs": 28,
+    "fats": 7.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Dahi Puri (high protein)",
+    "category": "Street Food",
+    "calories": 254,
+    "protein": 8.1,
+    "carbs": 28,
+    "fats": 10,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Aloo Tikki",
+    "category": "Street Food",
+    "calories": 280,
+    "protein": 5,
+    "carbs": 32,
+    "fats": 13,
+    "portion": "2 tikki"
+  },
+  {
+    "name": "Aloo Tikki (ghar ka)",
+    "category": "Street Food",
+    "calories": 258,
+    "protein": 5,
+    "carbs": 32,
+    "fats": 11.0,
+    "portion": "2 tikki"
+  },
+  {
+    "name": "Aloo Tikki (restaurant style)",
+    "category": "Street Food",
+    "calories": 330,
+    "protein": 5,
+    "carbs": 32,
+    "fats": 16.2,
+    "portion": "2 tikki"
+  },
+  {
+    "name": "Aloo Tikki (low oil)",
+    "category": "Street Food",
+    "calories": 246,
+    "protein": 5,
+    "carbs": 32,
+    "fats": 9.1,
+    "portion": "2 tikki"
+  },
+  {
+    "name": "Aloo Tikki (high protein)",
+    "category": "Street Food",
+    "calories": 297,
+    "protein": 6.8,
+    "carbs": 32,
+    "fats": 13,
+    "portion": "2 tikki"
+  },
+  {
+    "name": "Samosa",
+    "category": "Street Food",
+    "calories": 262,
+    "protein": 5,
+    "carbs": 31,
+    "fats": 13,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Samosa (ghar ka)",
+    "category": "Street Food",
+    "calories": 241,
+    "protein": 5,
+    "carbs": 31,
+    "fats": 11.0,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Samosa (restaurant style)",
+    "category": "Street Food",
+    "calories": 309,
+    "protein": 5,
+    "carbs": 31,
+    "fats": 16.2,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Samosa (low oil)",
+    "category": "Street Food",
+    "calories": 231,
+    "protein": 5,
+    "carbs": 31,
+    "fats": 9.1,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Samosa (high protein)",
+    "category": "Street Food",
+    "calories": 278,
+    "protein": 6.8,
+    "carbs": 31,
+    "fats": 13,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Kachori",
+    "category": "Street Food",
+    "calories": 300,
+    "protein": 6,
+    "carbs": 34,
+    "fats": 15,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Kachori (ghar ka)",
+    "category": "Street Food",
+    "calories": 276,
+    "protein": 6,
+    "carbs": 34,
+    "fats": 12.8,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Kachori (restaurant style)",
+    "category": "Street Food",
+    "calories": 354,
+    "protein": 6,
+    "carbs": 34,
+    "fats": 18.8,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Kachori (low oil)",
+    "category": "Street Food",
+    "calories": 264,
+    "protein": 6,
+    "carbs": 34,
+    "fats": 10.5,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Kachori (high protein)",
+    "category": "Street Food",
+    "calories": 318,
+    "protein": 8.1,
+    "carbs": 34,
+    "fats": 15,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Dabeli",
+    "category": "Street Food",
+    "calories": 320,
+    "protein": 7,
+    "carbs": 42,
+    "fats": 13,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Dabeli (ghar ka)",
+    "category": "Street Food",
+    "calories": 294,
+    "protein": 7,
+    "carbs": 42,
+    "fats": 11.0,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Dabeli (restaurant style)",
+    "category": "Street Food",
+    "calories": 378,
+    "protein": 7,
+    "carbs": 42,
+    "fats": 16.2,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Dabeli (low oil)",
+    "category": "Street Food",
+    "calories": 282,
+    "protein": 7,
+    "carbs": 42,
+    "fats": 9.1,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Dabeli (high protein)",
+    "category": "Street Food",
+    "calories": 339,
+    "protein": 9.5,
+    "carbs": 42,
+    "fats": 13,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Kathi Roll",
+    "category": "Street Food",
+    "calories": 380,
+    "protein": 15,
+    "carbs": 36,
+    "fats": 18,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Kathi Roll (ghar ka)",
+    "category": "Street Food",
+    "calories": 350,
+    "protein": 15,
+    "carbs": 36,
+    "fats": 15.3,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Kathi Roll (restaurant style)",
+    "category": "Street Food",
+    "calories": 448,
+    "protein": 15,
+    "carbs": 36,
+    "fats": 22.5,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Kathi Roll (low oil)",
+    "category": "Street Food",
+    "calories": 334,
+    "protein": 15,
+    "carbs": 36,
+    "fats": 12.6,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Kathi Roll (high protein)",
+    "category": "Street Food",
+    "calories": 403,
+    "protein": 20.2,
+    "carbs": 36,
+    "fats": 18,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Frankie",
+    "category": "Street Food",
+    "calories": 350,
+    "protein": 12,
+    "carbs": 40,
+    "fats": 14,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Frankie (ghar ka)",
+    "category": "Street Food",
+    "calories": 322,
+    "protein": 12,
+    "carbs": 40,
+    "fats": 11.9,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Frankie (restaurant style)",
+    "category": "Street Food",
+    "calories": 413,
+    "protein": 12,
+    "carbs": 40,
+    "fats": 17.5,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Frankie (low oil)",
+    "category": "Street Food",
+    "calories": 308,
+    "protein": 12,
+    "carbs": 40,
+    "fats": 9.8,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Frankie (high protein)",
+    "category": "Street Food",
+    "calories": 371,
+    "protein": 16.2,
+    "carbs": 40,
+    "fats": 14,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Chole Bhature",
+    "category": "Street Food",
+    "calories": 550,
+    "protein": 15,
+    "carbs": 64,
+    "fats": 26,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chole Bhature (ghar ka)",
+    "category": "Street Food",
+    "calories": 506,
+    "protein": 15,
+    "carbs": 64,
+    "fats": 22.1,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chole Bhature (restaurant style)",
+    "category": "Street Food",
+    "calories": 649,
+    "protein": 15,
+    "carbs": 64,
+    "fats": 32.5,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chole Bhature (low oil)",
+    "category": "Street Food",
+    "calories": 484,
+    "protein": 15,
+    "carbs": 64,
+    "fats": 18.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chole Bhature (high protein)",
+    "category": "Street Food",
+    "calories": 583,
+    "protein": 20.2,
+    "carbs": 64,
+    "fats": 26,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Kulcha Chole",
+    "category": "Street Food",
+    "calories": 480,
+    "protein": 14,
+    "carbs": 58,
+    "fats": 20,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Kulcha Chole (ghar ka)",
+    "category": "Street Food",
+    "calories": 442,
+    "protein": 14,
+    "carbs": 58,
+    "fats": 17.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Kulcha Chole (restaurant style)",
+    "category": "Street Food",
+    "calories": 566,
+    "protein": 14,
+    "carbs": 58,
+    "fats": 25.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Kulcha Chole (low oil)",
+    "category": "Street Food",
+    "calories": 422,
+    "protein": 14,
+    "carbs": 58,
+    "fats": 14.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Kulcha Chole (high protein)",
+    "category": "Street Food",
+    "calories": 509,
+    "protein": 18.9,
+    "carbs": 58,
+    "fats": 20,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Momos",
+    "category": "Street Food",
+    "calories": 240,
+    "protein": 9,
+    "carbs": 32,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Momos (ghar ka)",
+    "category": "Street Food",
+    "calories": 221,
+    "protein": 9,
+    "carbs": 32,
+    "fats": 6.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Momos (restaurant style)",
+    "category": "Street Food",
+    "calories": 283,
+    "protein": 9,
+    "carbs": 32,
+    "fats": 10.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Momos (low oil)",
+    "category": "Street Food",
+    "calories": 211,
+    "protein": 9,
+    "carbs": 32,
+    "fats": 5.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Momos (high protein)",
+    "category": "Street Food",
+    "calories": 254,
+    "protein": 12.2,
+    "carbs": 32,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chicken Momos",
+    "category": "Street Food",
+    "calories": 290,
+    "protein": 16,
+    "carbs": 30,
+    "fats": 11,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chicken Momos (ghar ka)",
+    "category": "Street Food",
+    "calories": 267,
+    "protein": 16,
+    "carbs": 30,
+    "fats": 9.3,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chicken Momos (restaurant style)",
+    "category": "Street Food",
+    "calories": 342,
+    "protein": 16,
+    "carbs": 30,
+    "fats": 13.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chicken Momos (low oil)",
+    "category": "Street Food",
+    "calories": 255,
+    "protein": 16,
+    "carbs": 30,
+    "fats": 7.7,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chicken Momos (high protein)",
+    "category": "Street Food",
+    "calories": 307,
+    "protein": 21.6,
+    "carbs": 30,
+    "fats": 11,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Egg Roll",
+    "category": "Street Food",
+    "calories": 330,
+    "protein": 14,
+    "carbs": 35,
+    "fats": 15,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Egg Roll (ghar ka)",
+    "category": "Street Food",
+    "calories": 304,
+    "protein": 14,
+    "carbs": 35,
+    "fats": 12.8,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Egg Roll (restaurant style)",
+    "category": "Street Food",
+    "calories": 389,
+    "protein": 14,
+    "carbs": 35,
+    "fats": 18.8,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Egg Roll (low oil)",
+    "category": "Street Food",
+    "calories": 290,
+    "protein": 14,
+    "carbs": 35,
+    "fats": 10.5,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Egg Roll (high protein)",
+    "category": "Street Food",
+    "calories": 350,
+    "protein": 18.9,
+    "carbs": 35,
+    "fats": 15,
+    "portion": "1 roll"
+  },
+  {
+    "name": "Bombay Sandwich",
+    "category": "Street Food",
+    "calories": 310,
+    "protein": 9,
+    "carbs": 42,
+    "fats": 11,
+    "portion": "1 sandwich"
+  },
+  {
+    "name": "Bombay Sandwich (ghar ka)",
+    "category": "Street Food",
+    "calories": 285,
+    "protein": 9,
+    "carbs": 42,
+    "fats": 9.3,
+    "portion": "1 sandwich"
+  },
+  {
+    "name": "Bombay Sandwich (restaurant style)",
+    "category": "Street Food",
+    "calories": 366,
+    "protein": 9,
+    "carbs": 42,
+    "fats": 13.8,
+    "portion": "1 sandwich"
+  },
+  {
+    "name": "Bombay Sandwich (low oil)",
+    "category": "Street Food",
+    "calories": 273,
+    "protein": 9,
+    "carbs": 42,
+    "fats": 7.7,
+    "portion": "1 sandwich"
+  },
+  {
+    "name": "Bombay Sandwich (high protein)",
+    "category": "Street Food",
+    "calories": 329,
+    "protein": 12.2,
+    "carbs": 42,
+    "fats": 11,
+    "portion": "1 sandwich"
+  },
+  {
+    "name": "Misal Pav",
+    "category": "Street Food",
+    "calories": 390,
+    "protein": 14,
+    "carbs": 45,
+    "fats": 17,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Misal Pav (ghar ka)",
+    "category": "Street Food",
+    "calories": 359,
+    "protein": 14,
+    "carbs": 45,
+    "fats": 14.4,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Misal Pav (restaurant style)",
+    "category": "Street Food",
+    "calories": 460,
+    "protein": 14,
+    "carbs": 45,
+    "fats": 21.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Misal Pav (low oil)",
+    "category": "Street Food",
+    "calories": 343,
+    "protein": 14,
+    "carbs": 45,
+    "fats": 11.9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Misal Pav (high protein)",
+    "category": "Street Food",
+    "calories": 413,
+    "protein": 18.9,
+    "carbs": 45,
+    "fats": 17,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Ragda Pattice",
+    "category": "Street Food",
+    "calories": 340,
+    "protein": 10,
+    "carbs": 42,
+    "fats": 12,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Ragda Pattice (ghar ka)",
+    "category": "Street Food",
+    "calories": 313,
+    "protein": 10,
+    "carbs": 42,
+    "fats": 10.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Ragda Pattice (restaurant style)",
+    "category": "Street Food",
+    "calories": 401,
+    "protein": 10,
+    "carbs": 42,
+    "fats": 15.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Ragda Pattice (low oil)",
+    "category": "Street Food",
+    "calories": 299,
+    "protein": 10,
+    "carbs": 42,
+    "fats": 8.4,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Ragda Pattice (high protein)",
+    "category": "Street Food",
+    "calories": 360,
+    "protein": 13.5,
+    "carbs": 42,
+    "fats": 12,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Poha",
+    "category": "Snacks",
+    "calories": 250,
+    "protein": 6,
+    "carbs": 38,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Poha (ghar ka)",
+    "category": "Snacks",
+    "calories": 230,
+    "protein": 6,
+    "carbs": 38,
+    "fats": 6.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Poha (restaurant style)",
+    "category": "Snacks",
+    "calories": 295,
+    "protein": 6,
+    "carbs": 38,
+    "fats": 10.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Poha (low oil)",
+    "category": "Snacks",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 38,
+    "fats": 5.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Poha (high protein)",
+    "category": "Snacks",
+    "calories": 265,
+    "protein": 8.1,
+    "carbs": 38,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Sabudana Khichdi",
+    "category": "Snacks",
+    "calories": 310,
+    "protein": 4,
+    "carbs": 46,
+    "fats": 12,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Sabudana Khichdi (ghar ka)",
+    "category": "Snacks",
+    "calories": 285,
+    "protein": 4,
+    "carbs": 46,
+    "fats": 10.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Sabudana Khichdi (restaurant style)",
+    "category": "Snacks",
+    "calories": 366,
+    "protein": 4,
+    "carbs": 46,
+    "fats": 15.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Sabudana Khichdi (low oil)",
+    "category": "Snacks",
+    "calories": 273,
+    "protein": 4,
+    "carbs": 46,
+    "fats": 8.4,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Sabudana Khichdi (high protein)",
+    "category": "Snacks",
+    "calories": 329,
+    "protein": 5.4,
+    "carbs": 46,
+    "fats": 12,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Thepla",
+    "category": "Snacks",
+    "calories": 160,
+    "protein": 4.5,
+    "carbs": 22,
+    "fats": 6,
+    "portion": "1 thepla"
+  },
+  {
+    "name": "Thepla (ghar ka)",
+    "category": "Snacks",
+    "calories": 147,
+    "protein": 4.5,
+    "carbs": 22,
+    "fats": 5.1,
+    "portion": "1 thepla"
+  },
+  {
+    "name": "Thepla (restaurant style)",
+    "category": "Snacks",
+    "calories": 189,
+    "protein": 4.5,
+    "carbs": 22,
+    "fats": 7.5,
+    "portion": "1 thepla"
+  },
+  {
+    "name": "Thepla (low oil)",
+    "category": "Snacks",
+    "calories": 141,
+    "protein": 4.5,
+    "carbs": 22,
+    "fats": 4.2,
+    "portion": "1 thepla"
+  },
+  {
+    "name": "Thepla (high protein)",
+    "category": "Snacks",
+    "calories": 170,
+    "protein": 6.1,
+    "carbs": 22,
+    "fats": 6,
+    "portion": "1 thepla"
+  },
+  {
+    "name": "Dhokla",
+    "category": "Snacks",
+    "calories": 140,
+    "protein": 6,
+    "carbs": 20,
+    "fats": 4,
+    "portion": "4 pieces"
+  },
+  {
+    "name": "Dhokla (ghar ka)",
+    "category": "Snacks",
+    "calories": 129,
+    "protein": 6,
+    "carbs": 20,
+    "fats": 3.4,
+    "portion": "4 pieces"
+  },
+  {
+    "name": "Dhokla (restaurant style)",
+    "category": "Snacks",
+    "calories": 165,
+    "protein": 6,
+    "carbs": 20,
+    "fats": 5.0,
+    "portion": "4 pieces"
+  },
+  {
+    "name": "Dhokla (low oil)",
+    "category": "Snacks",
+    "calories": 123,
+    "protein": 6,
+    "carbs": 20,
+    "fats": 2.8,
+    "portion": "4 pieces"
+  },
+  {
+    "name": "Dhokla (high protein)",
+    "category": "Snacks",
+    "calories": 148,
+    "protein": 8.1,
+    "carbs": 20,
+    "fats": 4,
+    "portion": "4 pieces"
+  },
+  {
+    "name": "Khaman",
+    "category": "Snacks",
+    "calories": 150,
+    "protein": 6,
+    "carbs": 21,
+    "fats": 5,
+    "portion": "4 pieces"
+  },
+  {
+    "name": "Khaman (ghar ka)",
+    "category": "Snacks",
+    "calories": 138,
+    "protein": 6,
+    "carbs": 21,
+    "fats": 4.2,
+    "portion": "4 pieces"
+  },
+  {
+    "name": "Khaman (restaurant style)",
+    "category": "Snacks",
+    "calories": 177,
+    "protein": 6,
+    "carbs": 21,
+    "fats": 6.2,
+    "portion": "4 pieces"
+  },
+  {
+    "name": "Khaman (low oil)",
+    "category": "Snacks",
+    "calories": 132,
+    "protein": 6,
+    "carbs": 21,
+    "fats": 3.5,
+    "portion": "4 pieces"
+  },
+  {
+    "name": "Khaman (high protein)",
+    "category": "Snacks",
+    "calories": 159,
+    "protein": 8.1,
+    "carbs": 21,
+    "fats": 5,
+    "portion": "4 pieces"
+  },
+  {
+    "name": "Handvo",
+    "category": "Snacks",
+    "calories": 220,
+    "protein": 9,
+    "carbs": 28,
+    "fats": 8,
+    "portion": "1 slice"
+  },
+  {
+    "name": "Handvo (ghar ka)",
+    "category": "Snacks",
+    "calories": 202,
+    "protein": 9,
+    "carbs": 28,
+    "fats": 6.8,
+    "portion": "1 slice"
+  },
+  {
+    "name": "Handvo (restaurant style)",
+    "category": "Snacks",
+    "calories": 260,
+    "protein": 9,
+    "carbs": 28,
+    "fats": 10.0,
+    "portion": "1 slice"
+  },
+  {
+    "name": "Handvo (low oil)",
+    "category": "Snacks",
+    "calories": 194,
+    "protein": 9,
+    "carbs": 28,
+    "fats": 5.6,
+    "portion": "1 slice"
+  },
+  {
+    "name": "Handvo (high protein)",
+    "category": "Snacks",
+    "calories": 233,
+    "protein": 12.2,
+    "carbs": 28,
+    "fats": 8,
+    "portion": "1 slice"
+  },
+  {
+    "name": "Murmura Chivda",
+    "category": "Snacks",
+    "calories": 130,
+    "protein": 2.5,
+    "carbs": 22,
+    "fats": 3.5,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Murmura Chivda (ghar ka)",
+    "category": "Snacks",
+    "calories": 120,
+    "protein": 2.5,
+    "carbs": 22,
+    "fats": 3.0,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Murmura Chivda (restaurant style)",
+    "category": "Snacks",
+    "calories": 153,
+    "protein": 2.5,
+    "carbs": 22,
+    "fats": 4.4,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Murmura Chivda (low oil)",
+    "category": "Snacks",
+    "calories": 114,
+    "protein": 2.5,
+    "carbs": 22,
+    "fats": 2.4,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Murmura Chivda (high protein)",
+    "category": "Snacks",
+    "calories": 138,
+    "protein": 3.4,
+    "carbs": 22,
+    "fats": 3.5,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Roasted Chana",
+    "category": "Snacks",
+    "calories": 120,
+    "protein": 6,
+    "carbs": 18,
+    "fats": 2,
+    "portion": "1 handful"
+  },
+  {
+    "name": "Roasted Chana (ghar ka)",
+    "category": "Snacks",
+    "calories": 110,
+    "protein": 6,
+    "carbs": 18,
+    "fats": 1.7,
+    "portion": "1 handful"
+  },
+  {
+    "name": "Roasted Chana (restaurant style)",
+    "category": "Snacks",
+    "calories": 142,
+    "protein": 6,
+    "carbs": 18,
+    "fats": 2.5,
+    "portion": "1 handful"
+  },
+  {
+    "name": "Roasted Chana (low oil)",
+    "category": "Snacks",
+    "calories": 106,
+    "protein": 6,
+    "carbs": 18,
+    "fats": 1.4,
+    "portion": "1 handful"
+  },
+  {
+    "name": "Roasted Chana (high protein)",
+    "category": "Snacks",
+    "calories": 127,
+    "protein": 8.1,
+    "carbs": 18,
+    "fats": 2,
+    "portion": "1 handful"
+  },
+  {
+    "name": "Peanut Chikki",
+    "category": "Snacks",
+    "calories": 170,
+    "protein": 5,
+    "carbs": 16,
+    "fats": 9,
+    "portion": "1 bar"
+  },
+  {
+    "name": "Peanut Chikki (ghar ka)",
+    "category": "Snacks",
+    "calories": 156,
+    "protein": 5,
+    "carbs": 16,
+    "fats": 7.6,
+    "portion": "1 bar"
+  },
+  {
+    "name": "Peanut Chikki (restaurant style)",
+    "category": "Snacks",
+    "calories": 201,
+    "protein": 5,
+    "carbs": 16,
+    "fats": 11.2,
+    "portion": "1 bar"
+  },
+  {
+    "name": "Peanut Chikki (low oil)",
+    "category": "Snacks",
+    "calories": 150,
+    "protein": 5,
+    "carbs": 16,
+    "fats": 6.3,
+    "portion": "1 bar"
+  },
+  {
+    "name": "Peanut Chikki (high protein)",
+    "category": "Snacks",
+    "calories": 180,
+    "protein": 6.8,
+    "carbs": 16,
+    "fats": 9,
+    "portion": "1 bar"
+  },
+  {
+    "name": "Khakhra",
+    "category": "Snacks",
+    "calories": 110,
+    "protein": 3,
+    "carbs": 17,
+    "fats": 3,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Khakhra (ghar ka)",
+    "category": "Snacks",
+    "calories": 101,
+    "protein": 3,
+    "carbs": 17,
+    "fats": 2.5,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Khakhra (restaurant style)",
+    "category": "Snacks",
+    "calories": 130,
+    "protein": 3,
+    "carbs": 17,
+    "fats": 3.8,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Khakhra (low oil)",
+    "category": "Snacks",
+    "calories": 97,
+    "protein": 3,
+    "carbs": 17,
+    "fats": 2.1,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Khakhra (high protein)",
+    "category": "Snacks",
+    "calories": 117,
+    "protein": 4.1,
+    "carbs": 17,
+    "fats": 3,
+    "portion": "1 piece"
+  },
+  {
+    "name": "Mathri",
+    "category": "Snacks",
+    "calories": 160,
+    "protein": 3,
+    "carbs": 18,
+    "fats": 8,
+    "portion": "2 pieces"
+  },
+  {
+    "name": "Mathri (ghar ka)",
+    "category": "Snacks",
+    "calories": 147,
+    "protein": 3,
+    "carbs": 18,
+    "fats": 6.8,
+    "portion": "2 pieces"
+  },
+  {
+    "name": "Mathri (restaurant style)",
+    "category": "Snacks",
+    "calories": 189,
+    "protein": 3,
+    "carbs": 18,
+    "fats": 10.0,
+    "portion": "2 pieces"
+  },
+  {
+    "name": "Mathri (low oil)",
+    "category": "Snacks",
+    "calories": 141,
+    "protein": 3,
+    "carbs": 18,
+    "fats": 5.6,
+    "portion": "2 pieces"
+  },
+  {
+    "name": "Mathri (high protein)",
+    "category": "Snacks",
+    "calories": 170,
+    "protein": 4.1,
+    "carbs": 18,
+    "fats": 8,
+    "portion": "2 pieces"
+  },
+  {
+    "name": "Namak Pare",
+    "category": "Snacks",
+    "calories": 180,
+    "protein": 3,
+    "carbs": 20,
+    "fats": 9,
+    "portion": "1 handful"
+  },
+  {
+    "name": "Namak Pare (ghar ka)",
+    "category": "Snacks",
+    "calories": 166,
+    "protein": 3,
+    "carbs": 20,
+    "fats": 7.6,
+    "portion": "1 handful"
+  },
+  {
+    "name": "Namak Pare (restaurant style)",
+    "category": "Snacks",
+    "calories": 212,
+    "protein": 3,
+    "carbs": 20,
+    "fats": 11.2,
+    "portion": "1 handful"
+  },
+  {
+    "name": "Namak Pare (low oil)",
+    "category": "Snacks",
+    "calories": 158,
+    "protein": 3,
+    "carbs": 20,
+    "fats": 6.3,
+    "portion": "1 handful"
+  },
+  {
+    "name": "Namak Pare (high protein)",
+    "category": "Snacks",
+    "calories": 191,
+    "protein": 4.1,
+    "carbs": 20,
+    "fats": 9,
+    "portion": "1 handful"
+  },
+  {
+    "name": "Besan Chilla",
+    "category": "Snacks",
+    "calories": 210,
+    "protein": 10,
+    "carbs": 20,
+    "fats": 9,
+    "portion": "2 chilla"
+  },
+  {
+    "name": "Besan Chilla (ghar ka)",
+    "category": "Snacks",
+    "calories": 193,
+    "protein": 10,
+    "carbs": 20,
+    "fats": 7.6,
+    "portion": "2 chilla"
+  },
+  {
+    "name": "Besan Chilla (restaurant style)",
+    "category": "Snacks",
+    "calories": 248,
+    "protein": 10,
+    "carbs": 20,
+    "fats": 11.2,
+    "portion": "2 chilla"
+  },
+  {
+    "name": "Besan Chilla (low oil)",
+    "category": "Snacks",
+    "calories": 185,
+    "protein": 10,
+    "carbs": 20,
+    "fats": 6.3,
+    "portion": "2 chilla"
+  },
+  {
+    "name": "Besan Chilla (high protein)",
+    "category": "Snacks",
+    "calories": 223,
+    "protein": 13.5,
+    "carbs": 20,
+    "fats": 9,
+    "portion": "2 chilla"
+  },
+  {
+    "name": "Moong Dal Chilla",
+    "category": "Snacks",
+    "calories": 190,
+    "protein": 11,
+    "carbs": 18,
+    "fats": 7,
+    "portion": "2 chilla"
+  },
+  {
+    "name": "Moong Dal Chilla (ghar ka)",
+    "category": "Snacks",
+    "calories": 175,
+    "protein": 11,
+    "carbs": 18,
+    "fats": 6.0,
+    "portion": "2 chilla"
+  },
+  {
+    "name": "Moong Dal Chilla (restaurant style)",
+    "category": "Snacks",
+    "calories": 224,
+    "protein": 11,
+    "carbs": 18,
+    "fats": 8.8,
+    "portion": "2 chilla"
+  },
+  {
+    "name": "Moong Dal Chilla (low oil)",
+    "category": "Snacks",
+    "calories": 167,
+    "protein": 11,
+    "carbs": 18,
+    "fats": 4.9,
+    "portion": "2 chilla"
+  },
+  {
+    "name": "Moong Dal Chilla (high protein)",
+    "category": "Snacks",
+    "calories": 201,
+    "protein": 14.9,
+    "carbs": 18,
+    "fats": 7,
+    "portion": "2 chilla"
+  },
+  {
+    "name": "Aloo Paratha",
+    "category": "Snacks",
+    "calories": 300,
+    "protein": 8,
+    "carbs": 42,
+    "fats": 11,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Aloo Paratha (ghar ka)",
+    "category": "Snacks",
+    "calories": 276,
+    "protein": 8,
+    "carbs": 42,
+    "fats": 9.3,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Aloo Paratha (restaurant style)",
+    "category": "Snacks",
+    "calories": 354,
+    "protein": 8,
+    "carbs": 42,
+    "fats": 13.8,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Aloo Paratha (low oil)",
+    "category": "Snacks",
+    "calories": 264,
+    "protein": 8,
+    "carbs": 42,
+    "fats": 7.7,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Aloo Paratha (high protein)",
+    "category": "Snacks",
+    "calories": 318,
+    "protein": 10.8,
+    "carbs": 42,
+    "fats": 11,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Paneer Paratha",
+    "category": "Snacks",
+    "calories": 340,
+    "protein": 14,
+    "carbs": 38,
+    "fats": 15,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Paneer Paratha (ghar ka)",
+    "category": "Snacks",
+    "calories": 313,
+    "protein": 14,
+    "carbs": 38,
+    "fats": 12.8,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Paneer Paratha (restaurant style)",
+    "category": "Snacks",
+    "calories": 401,
+    "protein": 14,
+    "carbs": 38,
+    "fats": 18.8,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Paneer Paratha (low oil)",
+    "category": "Snacks",
+    "calories": 299,
+    "protein": 14,
+    "carbs": 38,
+    "fats": 10.5,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Paneer Paratha (high protein)",
+    "category": "Snacks",
+    "calories": 360,
+    "protein": 18.9,
+    "carbs": 38,
+    "fats": 15,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Methi Paratha",
+    "category": "Snacks",
+    "calories": 260,
+    "protein": 7,
+    "carbs": 32,
+    "fats": 10,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Methi Paratha (ghar ka)",
+    "category": "Snacks",
+    "calories": 239,
+    "protein": 7,
+    "carbs": 32,
+    "fats": 8.5,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Methi Paratha (restaurant style)",
+    "category": "Snacks",
+    "calories": 307,
+    "protein": 7,
+    "carbs": 32,
+    "fats": 12.5,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Methi Paratha (low oil)",
+    "category": "Snacks",
+    "calories": 229,
+    "protein": 7,
+    "carbs": 32,
+    "fats": 7.0,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Methi Paratha (high protein)",
+    "category": "Snacks",
+    "calories": 276,
+    "protein": 9.5,
+    "carbs": 32,
+    "fats": 10,
+    "portion": "1 paratha"
+  },
+  {
+    "name": "Stuffed Kulcha",
+    "category": "Snacks",
+    "calories": 330,
+    "protein": 9,
+    "carbs": 46,
+    "fats": 12,
+    "portion": "1 kulcha"
+  },
+  {
+    "name": "Stuffed Kulcha (ghar ka)",
+    "category": "Snacks",
+    "calories": 304,
+    "protein": 9,
+    "carbs": 46,
+    "fats": 10.2,
+    "portion": "1 kulcha"
+  },
+  {
+    "name": "Stuffed Kulcha (restaurant style)",
+    "category": "Snacks",
+    "calories": 389,
+    "protein": 9,
+    "carbs": 46,
+    "fats": 15.0,
+    "portion": "1 kulcha"
+  },
+  {
+    "name": "Stuffed Kulcha (low oil)",
+    "category": "Snacks",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 46,
+    "fats": 8.4,
+    "portion": "1 kulcha"
+  },
+  {
+    "name": "Stuffed Kulcha (high protein)",
+    "category": "Snacks",
+    "calories": 350,
+    "protein": 12.2,
+    "carbs": 46,
+    "fats": 12,
+    "portion": "1 kulcha"
+  },
+  {
+    "name": "Sprouts Chaat",
+    "category": "Snacks",
+    "calories": 180,
+    "protein": 10,
+    "carbs": 26,
+    "fats": 4,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Sprouts Chaat (ghar ka)",
+    "category": "Snacks",
+    "calories": 166,
+    "protein": 10,
+    "carbs": 26,
+    "fats": 3.4,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Sprouts Chaat (restaurant style)",
+    "category": "Snacks",
+    "calories": 212,
+    "protein": 10,
+    "carbs": 26,
+    "fats": 5.0,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Sprouts Chaat (low oil)",
+    "category": "Snacks",
+    "calories": 158,
+    "protein": 10,
+    "carbs": 26,
+    "fats": 2.8,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Sprouts Chaat (high protein)",
+    "category": "Snacks",
+    "calories": 191,
+    "protein": 13.5,
+    "carbs": 26,
+    "fats": 4,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Fruit Chaat",
+    "category": "Snacks",
+    "calories": 130,
+    "protein": 2,
+    "carbs": 30,
+    "fats": 1,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Fruit Chaat (ghar ka)",
+    "category": "Snacks",
+    "calories": 120,
+    "protein": 2,
+    "carbs": 30,
+    "fats": 0.8,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Fruit Chaat (restaurant style)",
+    "category": "Snacks",
+    "calories": 153,
+    "protein": 2,
+    "carbs": 30,
+    "fats": 1.2,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Fruit Chaat (low oil)",
+    "category": "Snacks",
+    "calories": 114,
+    "protein": 2,
+    "carbs": 30,
+    "fats": 0.7,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Fruit Chaat (high protein)",
+    "category": "Snacks",
+    "calories": 138,
+    "protein": 2.7,
+    "carbs": 30,
+    "fats": 1,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Veg Biryani",
+    "category": "Rice dishes",
+    "calories": 380,
+    "protein": 9,
+    "carbs": 54,
+    "fats": 13,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Veg Biryani (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 350,
+    "protein": 9,
+    "carbs": 54,
+    "fats": 11.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Veg Biryani (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 448,
+    "protein": 9,
+    "carbs": 54,
+    "fats": 16.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Veg Biryani (low oil)",
+    "category": "Rice dishes",
+    "calories": 334,
+    "protein": 9,
+    "carbs": 54,
+    "fats": 9.1,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Veg Biryani (high protein)",
+    "category": "Rice dishes",
+    "calories": 403,
+    "protein": 12.2,
+    "carbs": 54,
+    "fats": 13,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chicken Biryani",
+    "category": "Rice dishes",
+    "calories": 480,
+    "protein": 22,
+    "carbs": 52,
+    "fats": 20,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chicken Biryani (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 442,
+    "protein": 22,
+    "carbs": 52,
+    "fats": 17.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chicken Biryani (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 566,
+    "protein": 22,
+    "carbs": 52,
+    "fats": 25.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chicken Biryani (low oil)",
+    "category": "Rice dishes",
+    "calories": 422,
+    "protein": 22,
+    "carbs": 52,
+    "fats": 14.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Chicken Biryani (high protein)",
+    "category": "Rice dishes",
+    "calories": 509,
+    "protein": 29.7,
+    "carbs": 52,
+    "fats": 20,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Mutton Biryani",
+    "category": "Rice dishes",
+    "calories": 560,
+    "protein": 24,
+    "carbs": 50,
+    "fats": 28,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Mutton Biryani (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 50,
+    "fats": 23.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Mutton Biryani (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 661,
+    "protein": 24,
+    "carbs": 50,
+    "fats": 35.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Mutton Biryani (low oil)",
+    "category": "Rice dishes",
+    "calories": 493,
+    "protein": 24,
+    "carbs": 50,
+    "fats": 19.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Mutton Biryani (high protein)",
+    "category": "Rice dishes",
+    "calories": 594,
+    "protein": 32.4,
+    "carbs": 50,
+    "fats": 28,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Egg Biryani",
+    "category": "Rice dishes",
+    "calories": 430,
+    "protein": 17,
+    "carbs": 50,
+    "fats": 17,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Egg Biryani (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 396,
+    "protein": 17,
+    "carbs": 50,
+    "fats": 14.4,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Egg Biryani (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 507,
+    "protein": 17,
+    "carbs": 50,
+    "fats": 21.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Egg Biryani (low oil)",
+    "category": "Rice dishes",
+    "calories": 378,
+    "protein": 17,
+    "carbs": 50,
+    "fats": 11.9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Egg Biryani (high protein)",
+    "category": "Rice dishes",
+    "calories": 456,
+    "protein": 23.0,
+    "carbs": 50,
+    "fats": 17,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Jeera Rice",
+    "category": "Rice dishes",
+    "calories": 230,
+    "protein": 4,
+    "carbs": 40,
+    "fats": 6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Jeera Rice (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 212,
+    "protein": 4,
+    "carbs": 40,
+    "fats": 5.1,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Jeera Rice (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 271,
+    "protein": 4,
+    "carbs": 40,
+    "fats": 7.5,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Jeera Rice (low oil)",
+    "category": "Rice dishes",
+    "calories": 202,
+    "protein": 4,
+    "carbs": 40,
+    "fats": 4.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Jeera Rice (high protein)",
+    "category": "Rice dishes",
+    "calories": 244,
+    "protein": 5.4,
+    "carbs": 40,
+    "fats": 6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Peas Pulao",
+    "category": "Rice dishes",
+    "calories": 280,
+    "protein": 6,
+    "carbs": 44,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Peas Pulao (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 258,
+    "protein": 6,
+    "carbs": 44,
+    "fats": 6.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Peas Pulao (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 330,
+    "protein": 6,
+    "carbs": 44,
+    "fats": 10.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Peas Pulao (low oil)",
+    "category": "Rice dishes",
+    "calories": 246,
+    "protein": 6,
+    "carbs": 44,
+    "fats": 5.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Peas Pulao (high protein)",
+    "category": "Rice dishes",
+    "calories": 297,
+    "protein": 8.1,
+    "carbs": 44,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Veg Pulao",
+    "category": "Rice dishes",
+    "calories": 300,
+    "protein": 7,
+    "carbs": 46,
+    "fats": 9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Veg Pulao (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 276,
+    "protein": 7,
+    "carbs": 46,
+    "fats": 7.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Veg Pulao (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 354,
+    "protein": 7,
+    "carbs": 46,
+    "fats": 11.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Veg Pulao (low oil)",
+    "category": "Rice dishes",
+    "calories": 264,
+    "protein": 7,
+    "carbs": 46,
+    "fats": 6.3,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Veg Pulao (high protein)",
+    "category": "Rice dishes",
+    "calories": 318,
+    "protein": 9.5,
+    "carbs": 46,
+    "fats": 9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Khichdi",
+    "category": "Rice dishes",
+    "calories": 260,
+    "protein": 9,
+    "carbs": 42,
+    "fats": 6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Khichdi (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 239,
+    "protein": 9,
+    "carbs": 42,
+    "fats": 5.1,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Khichdi (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 307,
+    "protein": 9,
+    "carbs": 42,
+    "fats": 7.5,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Khichdi (low oil)",
+    "category": "Rice dishes",
+    "calories": 229,
+    "protein": 9,
+    "carbs": 42,
+    "fats": 4.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Khichdi (high protein)",
+    "category": "Rice dishes",
+    "calories": 276,
+    "protein": 12.2,
+    "carbs": 42,
+    "fats": 6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Masala Khichdi",
+    "category": "Rice dishes",
+    "calories": 300,
+    "protein": 10,
+    "carbs": 45,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Masala Khichdi (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 276,
+    "protein": 10,
+    "carbs": 45,
+    "fats": 6.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Masala Khichdi (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 354,
+    "protein": 10,
+    "carbs": 45,
+    "fats": 10.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Masala Khichdi (low oil)",
+    "category": "Rice dishes",
+    "calories": 264,
+    "protein": 10,
+    "carbs": 45,
+    "fats": 5.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Masala Khichdi (high protein)",
+    "category": "Rice dishes",
+    "calories": 318,
+    "protein": 13.5,
+    "carbs": 45,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Curd Rice Bowl",
+    "category": "Rice dishes",
+    "calories": 250,
+    "protein": 7,
+    "carbs": 36,
+    "fats": 8,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Curd Rice Bowl (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 230,
+    "protein": 7,
+    "carbs": 36,
+    "fats": 6.8,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Curd Rice Bowl (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 295,
+    "protein": 7,
+    "carbs": 36,
+    "fats": 10.0,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Curd Rice Bowl (low oil)",
+    "category": "Rice dishes",
+    "calories": 220,
+    "protein": 7,
+    "carbs": 36,
+    "fats": 5.6,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Curd Rice Bowl (high protein)",
+    "category": "Rice dishes",
+    "calories": 265,
+    "protein": 9.5,
+    "carbs": 36,
+    "fats": 8,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Tomato Rice",
+    "category": "Rice dishes",
+    "calories": 290,
+    "protein": 6,
+    "carbs": 45,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Tomato Rice (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 267,
+    "protein": 6,
+    "carbs": 45,
+    "fats": 6.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Tomato Rice (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 342,
+    "protein": 6,
+    "carbs": 45,
+    "fats": 10.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Tomato Rice (low oil)",
+    "category": "Rice dishes",
+    "calories": 255,
+    "protein": 6,
+    "carbs": 45,
+    "fats": 5.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Tomato Rice (high protein)",
+    "category": "Rice dishes",
+    "calories": 307,
+    "protein": 8.1,
+    "carbs": 45,
+    "fats": 8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Coconut Rice",
+    "category": "Rice dishes",
+    "calories": 320,
+    "protein": 5,
+    "carbs": 43,
+    "fats": 12,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Coconut Rice (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 294,
+    "protein": 5,
+    "carbs": 43,
+    "fats": 10.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Coconut Rice (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 378,
+    "protein": 5,
+    "carbs": 43,
+    "fats": 15.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Coconut Rice (low oil)",
+    "category": "Rice dishes",
+    "calories": 282,
+    "protein": 5,
+    "carbs": 43,
+    "fats": 8.4,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Coconut Rice (high protein)",
+    "category": "Rice dishes",
+    "calories": 339,
+    "protein": 6.8,
+    "carbs": 43,
+    "fats": 12,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Lemon Rice Bowl",
+    "category": "Rice dishes",
+    "calories": 270,
+    "protein": 5,
+    "carbs": 41,
+    "fats": 9,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Lemon Rice Bowl (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 248,
+    "protein": 5,
+    "carbs": 41,
+    "fats": 7.6,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Lemon Rice Bowl (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 319,
+    "protein": 5,
+    "carbs": 41,
+    "fats": 11.2,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Lemon Rice Bowl (low oil)",
+    "category": "Rice dishes",
+    "calories": 238,
+    "protein": 5,
+    "carbs": 41,
+    "fats": 6.3,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Lemon Rice Bowl (high protein)",
+    "category": "Rice dishes",
+    "calories": 286,
+    "protein": 6.8,
+    "carbs": 41,
+    "fats": 9,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Tamarind Rice",
+    "category": "Rice dishes",
+    "calories": 300,
+    "protein": 6,
+    "carbs": 47,
+    "fats": 9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Tamarind Rice (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 276,
+    "protein": 6,
+    "carbs": 47,
+    "fats": 7.6,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Tamarind Rice (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 354,
+    "protein": 6,
+    "carbs": 47,
+    "fats": 11.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Tamarind Rice (low oil)",
+    "category": "Rice dishes",
+    "calories": 264,
+    "protein": 6,
+    "carbs": 47,
+    "fats": 6.3,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Tamarind Rice (high protein)",
+    "category": "Rice dishes",
+    "calories": 318,
+    "protein": 8.1,
+    "carbs": 47,
+    "fats": 9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Fried Rice Veg",
+    "category": "Rice dishes",
+    "calories": 340,
+    "protein": 8,
+    "carbs": 49,
+    "fats": 11,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Fried Rice Veg (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 313,
+    "protein": 8,
+    "carbs": 49,
+    "fats": 9.3,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Fried Rice Veg (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 401,
+    "protein": 8,
+    "carbs": 49,
+    "fats": 13.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Fried Rice Veg (low oil)",
+    "category": "Rice dishes",
+    "calories": 299,
+    "protein": 8,
+    "carbs": 49,
+    "fats": 7.7,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Fried Rice Veg (high protein)",
+    "category": "Rice dishes",
+    "calories": 360,
+    "protein": 10.8,
+    "carbs": 49,
+    "fats": 11,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Schezwan Rice",
+    "category": "Rice dishes",
+    "calories": 380,
+    "protein": 9,
+    "carbs": 54,
+    "fats": 13,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Schezwan Rice (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 350,
+    "protein": 9,
+    "carbs": 54,
+    "fats": 11.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Schezwan Rice (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 448,
+    "protein": 9,
+    "carbs": 54,
+    "fats": 16.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Schezwan Rice (low oil)",
+    "category": "Rice dishes",
+    "calories": 334,
+    "protein": 9,
+    "carbs": 54,
+    "fats": 9.1,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Schezwan Rice (high protein)",
+    "category": "Rice dishes",
+    "calories": 403,
+    "protein": 12.2,
+    "carbs": 54,
+    "fats": 13,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Paneer Pulao",
+    "category": "Rice dishes",
+    "calories": 360,
+    "protein": 12,
+    "carbs": 48,
+    "fats": 13,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Paneer Pulao (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 331,
+    "protein": 12,
+    "carbs": 48,
+    "fats": 11.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Paneer Pulao (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 425,
+    "protein": 12,
+    "carbs": 48,
+    "fats": 16.2,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Paneer Pulao (low oil)",
+    "category": "Rice dishes",
+    "calories": 317,
+    "protein": 12,
+    "carbs": 48,
+    "fats": 9.1,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Paneer Pulao (high protein)",
+    "category": "Rice dishes",
+    "calories": 382,
+    "protein": 16.2,
+    "carbs": 48,
+    "fats": 13,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Rajma Chawal",
+    "category": "Rice dishes",
+    "calories": 420,
+    "protein": 14,
+    "carbs": 63,
+    "fats": 10,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Rajma Chawal (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 386,
+    "protein": 14,
+    "carbs": 63,
+    "fats": 8.5,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Rajma Chawal (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 496,
+    "protein": 14,
+    "carbs": 63,
+    "fats": 12.5,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Rajma Chawal (low oil)",
+    "category": "Rice dishes",
+    "calories": 370,
+    "protein": 14,
+    "carbs": 63,
+    "fats": 7.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Rajma Chawal (high protein)",
+    "category": "Rice dishes",
+    "calories": 445,
+    "protein": 18.9,
+    "carbs": 63,
+    "fats": 10,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Kaddu Chawal",
+    "category": "Rice dishes",
+    "calories": 250,
+    "protein": 5,
+    "carbs": 39,
+    "fats": 7,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Kaddu Chawal (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 230,
+    "protein": 5,
+    "carbs": 39,
+    "fats": 6.0,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Kaddu Chawal (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 295,
+    "protein": 5,
+    "carbs": 39,
+    "fats": 8.8,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Kaddu Chawal (low oil)",
+    "category": "Rice dishes",
+    "calories": 220,
+    "protein": 5,
+    "carbs": 39,
+    "fats": 4.9,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Kaddu Chawal (high protein)",
+    "category": "Rice dishes",
+    "calories": 265,
+    "protein": 6.8,
+    "carbs": 39,
+    "fats": 7,
+    "portion": "1 plate"
+  },
+  {
+    "name": "Curd Quinoa Pulao",
+    "category": "Rice dishes",
+    "calories": 310,
+    "protein": 11,
+    "carbs": 40,
+    "fats": 10,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Curd Quinoa Pulao (ghar ka)",
+    "category": "Rice dishes",
+    "calories": 285,
+    "protein": 11,
+    "carbs": 40,
+    "fats": 8.5,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Curd Quinoa Pulao (restaurant style)",
+    "category": "Rice dishes",
+    "calories": 366,
+    "protein": 11,
+    "carbs": 40,
+    "fats": 12.5,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Curd Quinoa Pulao (low oil)",
+    "category": "Rice dishes",
+    "calories": 273,
+    "protein": 11,
+    "carbs": 40,
+    "fats": 7.0,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Curd Quinoa Pulao (high protein)",
+    "category": "Rice dishes",
+    "calories": 329,
+    "protein": 14.9,
+    "carbs": 40,
+    "fats": 10,
+    "portion": "1 bowl"
+  },
+  {
+    "name": "Masala Chai",
+    "category": "Beverages",
+    "calories": 120,
+    "protein": 3,
+    "carbs": 14,
+    "fats": 5,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Masala Chai (ghar ka)",
+    "category": "Beverages",
+    "calories": 110,
+    "protein": 3,
+    "carbs": 14,
+    "fats": 4.2,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Masala Chai (restaurant style)",
+    "category": "Beverages",
+    "calories": 142,
+    "protein": 3,
+    "carbs": 14,
+    "fats": 6.2,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Masala Chai (low oil)",
+    "category": "Beverages",
+    "calories": 106,
+    "protein": 3,
+    "carbs": 14,
+    "fats": 3.5,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Masala Chai (high protein)",
+    "category": "Beverages",
+    "calories": 127,
+    "protein": 4.1,
+    "carbs": 14,
+    "fats": 5,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Ginger Chai",
+    "category": "Beverages",
+    "calories": 110,
+    "protein": 3,
+    "carbs": 13,
+    "fats": 4,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Ginger Chai (ghar ka)",
+    "category": "Beverages",
+    "calories": 101,
+    "protein": 3,
+    "carbs": 13,
+    "fats": 3.4,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Ginger Chai (restaurant style)",
+    "category": "Beverages",
+    "calories": 130,
+    "protein": 3,
+    "carbs": 13,
+    "fats": 5.0,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Ginger Chai (low oil)",
+    "category": "Beverages",
+    "calories": 97,
+    "protein": 3,
+    "carbs": 13,
+    "fats": 2.8,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Ginger Chai (high protein)",
+    "category": "Beverages",
+    "calories": 117,
+    "protein": 4.1,
+    "carbs": 13,
+    "fats": 4,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Filter Coffee",
+    "category": "Beverages",
+    "calories": 90,
+    "protein": 2.5,
+    "carbs": 11,
+    "fats": 3,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Filter Coffee (ghar ka)",
+    "category": "Beverages",
+    "calories": 83,
+    "protein": 2.5,
+    "carbs": 11,
+    "fats": 2.5,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Filter Coffee (restaurant style)",
+    "category": "Beverages",
+    "calories": 106,
+    "protein": 2.5,
+    "carbs": 11,
+    "fats": 3.8,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Filter Coffee (low oil)",
+    "category": "Beverages",
+    "calories": 79,
+    "protein": 2.5,
+    "carbs": 11,
+    "fats": 2.1,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Filter Coffee (high protein)",
+    "category": "Beverages",
+    "calories": 95,
+    "protein": 3.4,
+    "carbs": 11,
+    "fats": 3,
+    "portion": "1 cup"
+  },
+  {
+    "name": "Buttermilk",
+    "category": "Beverages",
+    "calories": 60,
+    "protein": 2.5,
+    "carbs": 6,
+    "fats": 2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Buttermilk (ghar ka)",
+    "category": "Beverages",
+    "calories": 55,
+    "protein": 2.5,
+    "carbs": 6,
+    "fats": 1.7,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Buttermilk (restaurant style)",
+    "category": "Beverages",
+    "calories": 71,
+    "protein": 2.5,
+    "carbs": 6,
+    "fats": 2.5,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Buttermilk (low oil)",
+    "category": "Beverages",
+    "calories": 53,
+    "protein": 2.5,
+    "carbs": 6,
+    "fats": 1.4,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Buttermilk (high protein)",
+    "category": "Beverages",
+    "calories": 64,
+    "protein": 3.4,
+    "carbs": 6,
+    "fats": 2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Lassi Sweet",
+    "category": "Beverages",
+    "calories": 220,
+    "protein": 7,
+    "carbs": 30,
+    "fats": 8,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Lassi Sweet (ghar ka)",
+    "category": "Beverages",
+    "calories": 202,
+    "protein": 7,
+    "carbs": 30,
+    "fats": 6.8,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Lassi Sweet (restaurant style)",
+    "category": "Beverages",
+    "calories": 260,
+    "protein": 7,
+    "carbs": 30,
+    "fats": 10.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Lassi Sweet (low oil)",
+    "category": "Beverages",
+    "calories": 194,
+    "protein": 7,
+    "carbs": 30,
+    "fats": 5.6,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Lassi Sweet (high protein)",
+    "category": "Beverages",
+    "calories": 233,
+    "protein": 9.5,
+    "carbs": 30,
+    "fats": 8,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Lassi Salted",
+    "category": "Beverages",
+    "calories": 150,
+    "protein": 7,
+    "carbs": 14,
+    "fats": 6,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Lassi Salted (ghar ka)",
+    "category": "Beverages",
+    "calories": 138,
+    "protein": 7,
+    "carbs": 14,
+    "fats": 5.1,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Lassi Salted (restaurant style)",
+    "category": "Beverages",
+    "calories": 177,
+    "protein": 7,
+    "carbs": 14,
+    "fats": 7.5,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Lassi Salted (low oil)",
+    "category": "Beverages",
+    "calories": 132,
+    "protein": 7,
+    "carbs": 14,
+    "fats": 4.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Lassi Salted (high protein)",
+    "category": "Beverages",
+    "calories": 159,
+    "protein": 9.5,
+    "carbs": 14,
+    "fats": 6,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Mango Lassi",
+    "category": "Beverages",
+    "calories": 260,
+    "protein": 8,
+    "carbs": 36,
+    "fats": 9,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Mango Lassi (ghar ka)",
+    "category": "Beverages",
+    "calories": 239,
+    "protein": 8,
+    "carbs": 36,
+    "fats": 7.6,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Mango Lassi (restaurant style)",
+    "category": "Beverages",
+    "calories": 307,
+    "protein": 8,
+    "carbs": 36,
+    "fats": 11.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Mango Lassi (low oil)",
+    "category": "Beverages",
+    "calories": 229,
+    "protein": 8,
+    "carbs": 36,
+    "fats": 6.3,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Mango Lassi (high protein)",
+    "category": "Beverages",
+    "calories": 276,
+    "protein": 10.8,
+    "carbs": 36,
+    "fats": 9,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Nimbu Pani",
+    "category": "Beverages",
+    "calories": 55,
+    "protein": 0.2,
+    "carbs": 14,
+    "fats": 0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Nimbu Pani (ghar ka)",
+    "category": "Beverages",
+    "calories": 51,
+    "protein": 0.2,
+    "carbs": 14,
+    "fats": 0.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Nimbu Pani (restaurant style)",
+    "category": "Beverages",
+    "calories": 65,
+    "protein": 0.2,
+    "carbs": 14,
+    "fats": 0.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Nimbu Pani (low oil)",
+    "category": "Beverages",
+    "calories": 48,
+    "protein": 0.2,
+    "carbs": 14,
+    "fats": 0.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Nimbu Pani (high protein)",
+    "category": "Beverages",
+    "calories": 58,
+    "protein": 0.3,
+    "carbs": 14,
+    "fats": 0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Jaljeera",
+    "category": "Beverages",
+    "calories": 40,
+    "protein": 0.5,
+    "carbs": 9,
+    "fats": 0.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Jaljeera (ghar ka)",
+    "category": "Beverages",
+    "calories": 37,
+    "protein": 0.5,
+    "carbs": 9,
+    "fats": 0.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Jaljeera (restaurant style)",
+    "category": "Beverages",
+    "calories": 47,
+    "protein": 0.5,
+    "carbs": 9,
+    "fats": 0.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Jaljeera (low oil)",
+    "category": "Beverages",
+    "calories": 35,
+    "protein": 0.5,
+    "carbs": 9,
+    "fats": 0.1,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Jaljeera (high protein)",
+    "category": "Beverages",
+    "calories": 42,
+    "protein": 0.7,
+    "carbs": 9,
+    "fats": 0.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Coconut Water",
+    "category": "Beverages",
+    "calories": 45,
+    "protein": 0.5,
+    "carbs": 10,
+    "fats": 0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Coconut Water (ghar ka)",
+    "category": "Beverages",
+    "calories": 41,
+    "protein": 0.5,
+    "carbs": 10,
+    "fats": 0.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Coconut Water (restaurant style)",
+    "category": "Beverages",
+    "calories": 53,
+    "protein": 0.5,
+    "carbs": 10,
+    "fats": 0.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Coconut Water (low oil)",
+    "category": "Beverages",
+    "calories": 40,
+    "protein": 0.5,
+    "carbs": 10,
+    "fats": 0.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Coconut Water (high protein)",
+    "category": "Beverages",
+    "calories": 48,
+    "protein": 0.7,
+    "carbs": 10,
+    "fats": 0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Sattu Drink",
+    "category": "Beverages",
+    "calories": 170,
+    "protein": 8,
+    "carbs": 24,
+    "fats": 4,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Sattu Drink (ghar ka)",
+    "category": "Beverages",
+    "calories": 156,
+    "protein": 8,
+    "carbs": 24,
+    "fats": 3.4,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Sattu Drink (restaurant style)",
+    "category": "Beverages",
+    "calories": 201,
+    "protein": 8,
+    "carbs": 24,
+    "fats": 5.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Sattu Drink (low oil)",
+    "category": "Beverages",
+    "calories": 150,
+    "protein": 8,
+    "carbs": 24,
+    "fats": 2.8,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Sattu Drink (high protein)",
+    "category": "Beverages",
+    "calories": 180,
+    "protein": 10.8,
+    "carbs": 24,
+    "fats": 4,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Badam Milk",
+    "category": "Beverages",
+    "calories": 240,
+    "protein": 9,
+    "carbs": 24,
+    "fats": 12,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Badam Milk (ghar ka)",
+    "category": "Beverages",
+    "calories": 221,
+    "protein": 9,
+    "carbs": 24,
+    "fats": 10.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Badam Milk (restaurant style)",
+    "category": "Beverages",
+    "calories": 283,
+    "protein": 9,
+    "carbs": 24,
+    "fats": 15.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Badam Milk (low oil)",
+    "category": "Beverages",
+    "calories": 211,
+    "protein": 9,
+    "carbs": 24,
+    "fats": 8.4,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Badam Milk (high protein)",
+    "category": "Beverages",
+    "calories": 254,
+    "protein": 12.2,
+    "carbs": 24,
+    "fats": 12,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Turmeric Milk",
+    "category": "Beverages",
+    "calories": 180,
+    "protein": 8,
+    "carbs": 16,
+    "fats": 9,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Turmeric Milk (ghar ka)",
+    "category": "Beverages",
+    "calories": 166,
+    "protein": 8,
+    "carbs": 16,
+    "fats": 7.6,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Turmeric Milk (restaurant style)",
+    "category": "Beverages",
+    "calories": 212,
+    "protein": 8,
+    "carbs": 16,
+    "fats": 11.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Turmeric Milk (low oil)",
+    "category": "Beverages",
+    "calories": 158,
+    "protein": 8,
+    "carbs": 16,
+    "fats": 6.3,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Turmeric Milk (high protein)",
+    "category": "Beverages",
+    "calories": 191,
+    "protein": 10.8,
+    "carbs": 16,
+    "fats": 9,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Sugarcane Juice",
+    "category": "Beverages",
+    "calories": 180,
+    "protein": 0.4,
+    "carbs": 45,
+    "fats": 0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Sugarcane Juice (ghar ka)",
+    "category": "Beverages",
+    "calories": 166,
+    "protein": 0.4,
+    "carbs": 45,
+    "fats": 0.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Sugarcane Juice (restaurant style)",
+    "category": "Beverages",
+    "calories": 212,
+    "protein": 0.4,
+    "carbs": 45,
+    "fats": 0.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Sugarcane Juice (low oil)",
+    "category": "Beverages",
+    "calories": 158,
+    "protein": 0.4,
+    "carbs": 45,
+    "fats": 0.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Sugarcane Juice (high protein)",
+    "category": "Beverages",
+    "calories": 191,
+    "protein": 0.5,
+    "carbs": 45,
+    "fats": 0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Aam Panna",
+    "category": "Beverages",
+    "calories": 95,
+    "protein": 0.5,
+    "carbs": 23,
+    "fats": 0.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Aam Panna (ghar ka)",
+    "category": "Beverages",
+    "calories": 87,
+    "protein": 0.5,
+    "carbs": 23,
+    "fats": 0.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Aam Panna (restaurant style)",
+    "category": "Beverages",
+    "calories": 112,
+    "protein": 0.5,
+    "carbs": 23,
+    "fats": 0.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Aam Panna (low oil)",
+    "category": "Beverages",
+    "calories": 84,
+    "protein": 0.5,
+    "carbs": 23,
+    "fats": 0.1,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Aam Panna (high protein)",
+    "category": "Beverages",
+    "calories": 101,
+    "protein": 0.7,
+    "carbs": 23,
+    "fats": 0.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Solkadhi",
+    "category": "Beverages",
+    "calories": 80,
+    "protein": 1.5,
+    "carbs": 7,
+    "fats": 5,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Solkadhi (ghar ka)",
+    "category": "Beverages",
+    "calories": 74,
+    "protein": 1.5,
+    "carbs": 7,
+    "fats": 4.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Solkadhi (restaurant style)",
+    "category": "Beverages",
+    "calories": 94,
+    "protein": 1.5,
+    "carbs": 7,
+    "fats": 6.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Solkadhi (low oil)",
+    "category": "Beverages",
+    "calories": 70,
+    "protein": 1.5,
+    "carbs": 7,
+    "fats": 3.5,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Solkadhi (high protein)",
+    "category": "Beverages",
+    "calories": 85,
+    "protein": 2.0,
+    "carbs": 7,
+    "fats": 5,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Ragi Malt",
+    "category": "Beverages",
+    "calories": 160,
+    "protein": 5,
+    "carbs": 25,
+    "fats": 4,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Ragi Malt (ghar ka)",
+    "category": "Beverages",
+    "calories": 147,
+    "protein": 5,
+    "carbs": 25,
+    "fats": 3.4,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Ragi Malt (restaurant style)",
+    "category": "Beverages",
+    "calories": 189,
+    "protein": 5,
+    "carbs": 25,
+    "fats": 5.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Ragi Malt (low oil)",
+    "category": "Beverages",
+    "calories": 141,
+    "protein": 5,
+    "carbs": 25,
+    "fats": 2.8,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Ragi Malt (high protein)",
+    "category": "Beverages",
+    "calories": 170,
+    "protein": 6.8,
+    "carbs": 25,
+    "fats": 4,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Kanji",
+    "category": "Beverages",
+    "calories": 35,
+    "protein": 1,
+    "carbs": 7,
+    "fats": 0.1,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Kanji (ghar ka)",
+    "category": "Beverages",
+    "calories": 32,
+    "protein": 1,
+    "carbs": 7,
+    "fats": 0.1,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Kanji (restaurant style)",
+    "category": "Beverages",
+    "calories": 41,
+    "protein": 1,
+    "carbs": 7,
+    "fats": 0.1,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Kanji (low oil)",
+    "category": "Beverages",
+    "calories": 31,
+    "protein": 1,
+    "carbs": 7,
+    "fats": 0.1,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Kanji (high protein)",
+    "category": "Beverages",
+    "calories": 37,
+    "protein": 1.4,
+    "carbs": 7,
+    "fats": 0.1,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Cold Coffee Indian",
+    "category": "Beverages",
+    "calories": 190,
+    "protein": 6,
+    "carbs": 24,
+    "fats": 7,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Cold Coffee Indian (ghar ka)",
+    "category": "Beverages",
+    "calories": 175,
+    "protein": 6,
+    "carbs": 24,
+    "fats": 6.0,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Cold Coffee Indian (restaurant style)",
+    "category": "Beverages",
+    "calories": 224,
+    "protein": 6,
+    "carbs": 24,
+    "fats": 8.8,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Cold Coffee Indian (low oil)",
+    "category": "Beverages",
+    "calories": 167,
+    "protein": 6,
+    "carbs": 24,
+    "fats": 4.9,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Cold Coffee Indian (high protein)",
+    "category": "Beverages",
+    "calories": 201,
+    "protein": 8.1,
+    "carbs": 24,
+    "fats": 7,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Rose Milk",
+    "category": "Beverages",
+    "calories": 210,
+    "protein": 7,
+    "carbs": 31,
+    "fats": 6,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Rose Milk (ghar ka)",
+    "category": "Beverages",
+    "calories": 193,
+    "protein": 7,
+    "carbs": 31,
+    "fats": 5.1,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Rose Milk (restaurant style)",
+    "category": "Beverages",
+    "calories": 248,
+    "protein": 7,
+    "carbs": 31,
+    "fats": 7.5,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Rose Milk (low oil)",
+    "category": "Beverages",
+    "calories": 185,
+    "protein": 7,
+    "carbs": 31,
+    "fats": 4.2,
+    "portion": "1 glass"
+  },
+  {
+    "name": "Rose Milk (high protein)",
+    "category": "Beverages",
+    "calories": 223,
+    "protein": 9.5,
+    "carbs": 31,
+    "fats": 6,
+    "portion": "1 glass"
+  }
+]
